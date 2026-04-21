@@ -1,0 +1,5 @@
+SalesPatriot_interview_task_fsc/
+.env.local
+node_modules/
+.next/
+.DS_Store
