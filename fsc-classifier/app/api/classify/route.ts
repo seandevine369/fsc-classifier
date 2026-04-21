@@ -38,6 +38,31 @@ export async function POST(req: NextRequest) {
         : Promise.resolve(null),
     ]);
 
+    const hasScrape = !!scrapeRes?.text;
+    const hasPdf = !!pdfRes?.text;
+    const hasNotes = !!notes;
+
+    // Log any silent failures so we can see them server-side.
+    if (url && !hasScrape) {
+      console.warn(`[/api/classify] scrape failed for ${url}:`, scrapeRes?.error);
+    }
+    if (pdf instanceof File && pdf.size > 0 && !hasPdf) {
+      console.warn(`[/api/classify] pdf extraction failed (file ${pdf.size} bytes):`, pdfRes?.error);
+    }
+
+    // Only fail the whole request if NOTHING usable came in (no scraped text,
+    // no PDF text, no notes, and no URL/domain that could still guide the LLM).
+    if (!hasScrape && !hasPdf && !hasNotes && !url && !emailDomain) {
+      return NextResponse.json(
+        {
+          error: pdfRes?.error
+            ? `PDF parse failed: ${pdfRes.error}`
+            : "Couldn't extract any usable text. Provide a website, PDF, or notes.",
+        },
+        { status: 400 },
+      );
+    }
+
     const profile = await buildProfile({
       name,
       url,

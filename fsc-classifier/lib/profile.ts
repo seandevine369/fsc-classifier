@@ -80,6 +80,7 @@ Rules:
   3. **NEVER invent product lines that aren't mentioned in the source text or covered by the NAICS whitelist above.** For NAICS codes not on the list, leave keywords alone — the classify step will interpret the raw code using Claude's general knowledge.
 - If the text is thin, still return all fields — use empty arrays rather than inventing.
 - Never fabricate capabilities the source does not support.
+- **Keep each array to at most 20 items** (prefer distinct product/service categories over near-duplicates; merge minor variants). Summary should be 2–3 sentences max.
 - Respond with JSON ONLY matching this shape:
   { "summary": string,
     "products": string[],
@@ -98,13 +99,22 @@ export async function buildProfile(input: {
   scrapedText?: string;
   pdfText?: string;
 }): Promise<Profile> {
+  // Hard cap on combined profile input. Past ~15k chars, more text gives
+  // rapidly diminishing returns and risks the profile LLM blowing its output
+  // budget on exhaustive keyword lists. Scraped text is truncated first since
+  // it's usually padded with navigation chrome; PDFs are more information-dense.
+  const MAX_SCRAPED = 12_000;
+  const MAX_PDF = 15_000;
+  const scrapedText = input.scrapedText?.slice(0, MAX_SCRAPED);
+  const pdfText = input.pdfText?.slice(0, MAX_PDF);
+
   const parts: string[] = [];
   parts.push(`Company name: ${input.name}`);
   if (input.url) parts.push(`Website: ${input.url}`);
   if (input.emailDomain) parts.push(`Email domain: ${input.emailDomain}`);
   if (input.notes) parts.push(`\n--- NOTES (user-provided) ---\n${input.notes}`);
-  if (input.scrapedText) parts.push(`\n--- SCRAPED WEBSITE TEXT ---\n${input.scrapedText}`);
-  if (input.pdfText) parts.push(`\n--- PDF TEXT ---\n${input.pdfText}`);
+  if (scrapedText) parts.push(`\n--- SCRAPED WEBSITE TEXT ---\n${scrapedText}`);
+  if (pdfText) parts.push(`\n--- PDF TEXT ---\n${pdfText}`);
 
   const user = parts.join("\n");
   return chatJSON({
@@ -112,6 +122,6 @@ export async function buildProfile(input: {
     user,
     schema: ProfileSchema,
     temperature: 0,
-    maxTokens: 1500,
+    maxTokens: 4000,
   });
 }

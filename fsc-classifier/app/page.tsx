@@ -1,9 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { Header } from "./components/Header";
 import { StarButton } from "./components/StarButton";
+import { ClassifyingState } from "./components/ClassifyingState";
 import { useMyCodes } from "../lib/my-codes";
 
 type Confidence = "high" | "medium" | "low";
@@ -157,18 +158,12 @@ export default function Home() {
             </Field>
 
             <Field label="Capabilities PDF">
-              <input
-                type="file"
-                accept="application/pdf"
-                onChange={(e) => setPdf(e.target.files?.[0] ?? null)}
-                className="block w-full text-sm text-zinc-700 file:mr-3 file:rounded file:border-0 file:bg-[#f6f6f6] file:px-3 file:py-2 file:text-sm file:font-medium hover:file:bg-zinc-200"
-                disabled={loading}
-              />
+              <PdfUpload value={pdf} onChange={setPdf} disabled={loading} />
             </Field>
 
             <div className="flex items-center justify-between border-t border-black/5 pt-5">
               <p className="text-xs text-zinc-500">
-                {loading ? "Scraping, profiling, classifying — typically 15–30s." : "Classification runs as one request."}
+                {loading ? "Running — see progress below." : "Classification runs as one request."}
               </p>
               <button
                 type="submit"
@@ -187,11 +182,9 @@ export default function Home() {
           </div>
         )}
 
-        {result && <Results result={result} debug={debug} />}
+        {loading && <ClassifyingState />}
+        {!loading && result && <Results result={result} debug={debug} />}
 
-        <footer className="mt-10 text-center text-xs text-zinc-500">
-          Prototype · FSC Classifier · {new Date().getFullYear()}
-        </footer>
       </main>
     </div>
   );
@@ -394,5 +387,53 @@ function Field({
       {children}
       {hint && <span className="mt-1 block text-xs text-zinc-500">{hint}</span>}
     </label>
+  );
+}
+
+function PdfUpload({
+  value,
+  onChange,
+  disabled,
+}: {
+  value: File | null;
+  onChange: (f: File | null) => void;
+  disabled?: boolean;
+}) {
+  const inputRef = useRef<HTMLInputElement>(null);
+  if (value) {
+    return (
+      <div className="flex items-center justify-between gap-3 rounded-md border border-zinc-300 bg-zinc-50 px-3 py-2.5 text-sm">
+        <div className="flex min-w-0 items-center gap-2">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="shrink-0 text-zinc-500">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+          </svg>
+          <span className="truncate">{value.name}</span>
+          <span className="shrink-0 text-xs text-zinc-500">({Math.round(value.size / 1024)} KB)</span>
+        </div>
+        <button
+          type="button"
+          disabled={disabled}
+          onClick={() => {
+            onChange(null);
+            if (inputRef.current) inputRef.current.value = "";
+          }}
+          aria-label="Remove file"
+          className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-zinc-400 hover:bg-zinc-200 hover:text-zinc-700 disabled:cursor-not-allowed disabled:opacity-50"
+        >
+          ×
+        </button>
+      </div>
+    );
+  }
+  return (
+    <input
+      ref={inputRef}
+      type="file"
+      accept="application/pdf"
+      onChange={(e) => onChange(e.target.files?.[0] ?? null)}
+      className="block w-full text-sm text-zinc-700 file:mr-3 file:rounded file:border-0 file:bg-[#f6f6f6] file:px-3 file:py-2 file:text-sm file:font-medium hover:file:bg-zinc-200"
+      disabled={disabled}
+    />
   );
 }

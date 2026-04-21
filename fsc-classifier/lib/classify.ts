@@ -20,7 +20,16 @@ const SYSTEM = `You are an expert in the U.S. Federal Supply Classification (FSC
 Rules:
 - ONLY pick codes from the provided candidate list. Never invent a code.
 - Pick the codes that describe what the company *sells or manufactures*, not merely what they *use*. (A company that makes aircraft parts sells aircraft parts; they do not "sell" the steel they purchase as raw material; they do not "sell" the welding equipment they operate.)
-- **SELF-CONTRADICTION RULE (strict):** If your reasoning would include phrases like "uses rather than sells," "likely use rather than manufacture," "operates but does not manufacture," "fabricates parts from X rather than sells X," or "they use this equipment rather than make it," then the code FAILS the sells-vs-uses test — OMIT it entirely. Do NOT include the code at "low" confidence as a hedge. If you cannot write a confident reasoning that the company *actively sells or manufactures* the thing described, leave the code out.
+- **SELF-CONTRADICTION RULE (strict):** A code must be OMITTED (not low-confidence, not included at all) if your reasoning would contain any of these hedges:
+    * "uses rather than sells" / "use this equipment rather than manufacture"
+    * "likely use rather than manufacture"
+    * "operates but does not manufacture"
+    * "fabricates parts from X rather than sells X"
+    * "no direct evidence" / "no direct mention" / "not directly evidenced"
+    * "not explicitly stated" / "doesn't explicitly state" / "profile doesn't state"
+    * "could produce" / "could include" / "might produce" / "typically produce" WITHOUT a concrete citation from the profile
+    * "though profile doesn't..." / "though not specifically mentioned" / "though no explicit..."
+  If you find yourself typing any of those, the code does not belong in the output. Return only codes you can defend with a positive, confident sentence citing evidence already in the profile.
 - Use the INCLUDES/EXCLUDES in the candidate list to decide boundary cases.
 - **Treat SIC and NAICS codes as strong signals** — they directly indicate what the company manufactures. Examples:
   - NAICS 332722 (Bolt/Nut/Screw/Rivet/Washer Mfg) → fastener-family FSC codes in 5305–5340 are likely applicable
