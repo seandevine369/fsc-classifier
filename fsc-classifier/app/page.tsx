@@ -1,7 +1,10 @@
 "use client";
 
-import Image from "next/image";
+import Link from "next/link";
 import { useMemo, useState } from "react";
+import { Header } from "./components/Header";
+import { StarButton } from "./components/StarButton";
+import { useMyCodes } from "../lib/my-codes";
 
 type Confidence = "high" | "medium" | "low";
 type Code = {
@@ -79,16 +82,9 @@ export default function Home() {
 
   return (
     <div className="min-h-full bg-[#f6f6f6] text-[#12171a]">
-      <header className="bg-[#12171a] text-white shadow-sm">
-        <div className={`${pageX} flex items-center justify-between py-4`}>
-          <div className="flex items-center gap-3">
-            <Image src="/sp-logo-white.png" alt="SalesPatriot" width={30} height={30} priority />
-            <div className="flex items-baseline gap-2.5">
-              <span className="text-base font-semibold tracking-tight">SalesPatriot</span>
-              <span className="hidden sm:inline text-[11px] font-medium uppercase tracking-[0.2em] text-white/50">FSC Classifier</span>
-            </div>
-          </div>
-          <label className="flex select-none items-center gap-2 text-xs text-white/60 hover:text-white/90">
+      <Header
+        right={
+          <label className="flex select-none items-center gap-2 hover:text-white/90">
             <input
               type="checkbox"
               checked={debug}
@@ -97,8 +93,8 @@ export default function Home() {
             />
             Debug
           </label>
-        </div>
-      </header>
+        }
+      />
 
       <main className={`${pageX} py-10`}>
         <div className="mb-8">
@@ -193,9 +189,8 @@ export default function Home() {
 
         {result && <Results result={result} debug={debug} />}
 
-        <footer className="mt-10 flex items-center justify-between text-xs text-zinc-500">
-          <span>Prototype · FSC Classifier · {new Date().getFullYear()}</span>
-          <a href="/search" className="hover:text-[#1957ea]">Search FSC codes →</a>
+        <footer className="mt-10 text-center text-xs text-zinc-500">
+          Prototype · FSC Classifier · {new Date().getFullYear()}
         </footer>
       </main>
     </div>
@@ -203,6 +198,13 @@ export default function Home() {
 }
 
 function Results({ result, debug }: { result: ClassifyResult; debug: boolean }) {
+  const { addMany, has, hydrated } = useMyCodes();
+  const allCodes = useMemo(() => result.codes.map((c) => c.code), [result.codes]);
+  const unsavedCount = useMemo(
+    () => (hydrated ? allCodes.filter((c) => !has(c)).length : allCodes.length),
+    [allCodes, has, hydrated],
+  );
+
   const grouped = useMemo(() => {
     const by = new Map<string, { groupCode: string; groupTitle: string; codes: Code[] }>();
     for (const c of result.codes) {
@@ -225,13 +227,24 @@ function Results({ result, debug }: { result: ClassifyResult; debug: boolean }) 
   return (
     <section className="mt-8 space-y-6">
       <div className="rounded-xl border border-black/5 bg-white p-6 shadow-sm sm:p-8">
-        <div className="mb-6 flex items-baseline justify-between">
-          <h2 className="text-xl font-semibold tracking-tight">Results</h2>
-          <span className="text-xs text-zinc-500">
-            {result.codes.length} {result.codes.length === 1 ? "code" : "codes"} · {grouped.length}{" "}
-            {grouped.length === 1 ? "group" : "groups"}
-            {debug && <> · shortlisted from {result.candidateCount} candidates</>}
-          </span>
+        <div className="mb-6 flex items-baseline justify-between gap-4">
+          <div>
+            <h2 className="text-xl font-semibold tracking-tight">Results</h2>
+            <span className="mt-0.5 block text-xs text-zinc-500">
+              {result.codes.length} {result.codes.length === 1 ? "code" : "codes"} · {grouped.length}{" "}
+              {grouped.length === 1 ? "group" : "groups"}
+              {debug && <> · shortlisted from {result.candidateCount} candidates</>}
+            </span>
+          </div>
+          {result.codes.length > 0 && unsavedCount > 0 && (
+            <button
+              type="button"
+              onClick={() => addMany(allCodes)}
+              className="shrink-0 rounded-md border border-[#1957ea]/30 bg-[#1957ea]/5 px-3 py-1.5 text-xs font-medium text-[#1447c4] transition-colors hover:bg-[#1957ea]/10"
+            >
+              + Save all {unsavedCount} to My codes
+            </button>
+          )}
         </div>
 
         {result.codes.length === 0 ? (
@@ -249,11 +262,14 @@ function Results({ result, debug }: { result: ClassifyResult; debug: boolean }) 
                   {g.codes.map((c) => (
                     <li key={c.code} className="bg-zinc-50/50 p-4">
                       <div className="flex items-start justify-between gap-3">
-                        <div>
-                          <span className="inline-block rounded bg-[#12171a] px-1.5 py-0.5 font-mono text-xs font-semibold text-white">
-                            {c.code}
-                          </span>
-                          <span className="ml-2 text-sm font-medium">{c.title}</span>
+                        <div className="flex items-start gap-2">
+                          <StarButton code={c.code} />
+                          <div>
+                            <span className="inline-block rounded bg-[#12171a] px-1.5 py-0.5 font-mono text-xs font-semibold text-white">
+                              {c.code}
+                            </span>
+                            <span className="ml-2 text-sm font-medium">{c.title}</span>
+                          </div>
                         </div>
                         {debug && <ConfidenceBadge c={c.confidence} />}
                       </div>

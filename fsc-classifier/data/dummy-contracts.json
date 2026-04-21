@@ -1,0 +1,4086 @@
+[
+  {
+    "id": "C0194",
+    "solicitationNumber": "36C24E-25-R-9915",
+    "title": "Relays And Solenoids for Fleet Sustainment",
+    "description": "Firm-fixed-price IDIQ for relays and solenoids. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "Department of Veterans Affairs",
+    "fscCodes": [
+      "5945",
+      "5910",
+      "5905"
+    ],
+    "value": 4498000,
+    "postedDate": "2026-04-06",
+    "responseDate": "2026-05-24",
+    "setAside": "Sole Source",
+    "location": "Hill AFB, UT"
+  },
+  {
+    "id": "C0133",
+    "solicitationNumber": "70Z03-26-R-3029",
+    "title": "Fittings For Rope, Cable, And Chain — IDIQ",
+    "description": "Firm-fixed-price IDIQ for fittings for rope, cable, and chain. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "4030"
+    ],
+    "value": 1112500,
+    "postedDate": "2026-03-23",
+    "responseDate": "2026-05-20",
+    "setAside": "Small Business Set-Aside",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0148",
+    "solicitationNumber": "N00383-25-R-9245",
+    "title": "Valves, Nonpowered — Spare Parts",
+    "description": "Firm-fixed-price IDIQ for valves, nonpowered. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "U.S. Navy — NAVSUP",
+    "fscCodes": [
+      "4820",
+      "4810"
+    ],
+    "value": 417500,
+    "postedDate": "2026-04-13",
+    "responseDate": "2026-06-12",
+    "setAside": "Small Business Set-Aside",
+    "location": "Philadelphia, PA"
+  },
+  {
+    "id": "C0153",
+    "solicitationNumber": "70RSAT-25-R-0501",
+    "title": "Screws for Fleet Sustainment",
+    "description": "Brand-name-or-equal procurement for screws used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "5305"
+    ],
+    "value": 28000,
+    "postedDate": "2026-04-04",
+    "responseDate": "2026-05-12",
+    "setAside": "Sole Source",
+    "location": "Aberdeen Proving Ground, MD"
+  },
+  {
+    "id": "C0243",
+    "solicitationNumber": "W91CRB-25-R-4861",
+    "title": "Rubber Fabricated Materials — Forecasted Demand FY26",
+    "description": "Brand-name-or-equal procurement for rubber fabricated materials used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "U.S. Army — ACC-APG",
+    "fscCodes": [
+      "9320",
+      "9390",
+      "9330"
+    ],
+    "value": 54000,
+    "postedDate": "2026-04-10",
+    "responseDate": "2026-05-26",
+    "setAside": "Small Business Set-Aside",
+    "location": "Tobyhanna, PA"
+  },
+  {
+    "id": "C0253",
+    "solicitationNumber": "SPE4A5-25-R-7933",
+    "title": "Plate, Sheet, Strip, And Foil; Nonferrous Base Metal — Spare Parts",
+    "description": "The Government intends to award a sole-source contract for plate, sheet, strip, and foil; nonferrous base metal to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "9535",
+      "9545",
+      "9510"
+    ],
+    "value": 83000,
+    "postedDate": "2026-03-30",
+    "responseDate": "2026-06-07",
+    "setAside": "Sole Source",
+    "location": "Hill AFB, UT"
+  },
+  {
+    "id": "C0129",
+    "solicitationNumber": "FA8601-25-R-9727",
+    "title": "Fiber Rope, Cordage, And Twine — Repair and Overhaul",
+    "description": "The U.S. Air Force requires a reliable source for fiber rope, cordage, and twine. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "4020",
+      "4010",
+      "4030"
+    ],
+    "value": 13500,
+    "postedDate": "2026-03-31",
+    "responseDate": "2026-06-06",
+    "setAside": "HUBZone Set-Aside",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0204",
+    "solicitationNumber": "SPE1C1-25-R-5625",
+    "title": "Electrical Control Equipment — Repair and Overhaul",
+    "description": "Firm-fixed-price IDIQ for electrical control equipment. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "DLA Troop Support",
+    "fscCodes": [
+      "6110",
+      "6116"
+    ],
+    "value": 986500,
+    "postedDate": "2026-04-08",
+    "responseDate": "2026-05-16",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Warner Robins, GA"
+  },
+  {
+    "id": "C0131",
+    "solicitationNumber": "M67004-26-R-7454",
+    "title": "Fiber Rope, Cordage, And Twine — Replacement Program",
+    "description": "This solicitation seeks qualified vendors to supply fiber rope, cordage, and twine meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "4020",
+      "4010"
+    ],
+    "value": 4248500,
+    "postedDate": "2026-04-07",
+    "responseDate": "2026-06-16",
+    "setAside": "Full and Open Competition",
+    "location": "Yorktown, VA"
+  },
+  {
+    "id": "C0235",
+    "solicitationNumber": "N00019-24-R-9093",
+    "title": "Requirements Contract for Clothing, Special Purpose",
+    "description": "Brand-name-or-equal procurement for clothing, special purpose used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "8415",
+      "8455"
+    ],
+    "value": 9000,
+    "postedDate": "2026-04-03",
+    "responseDate": "2026-06-08",
+    "setAside": "8(a) Competitive",
+    "location": "Hill AFB, UT"
+  },
+  {
+    "id": "C0163",
+    "solicitationNumber": "47QSMD-26-R-7743",
+    "title": "Nuts And Washers — Depot-Level Maintenance",
+    "description": "The Government intends to award a sole-source contract for nuts and washers to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "5310"
+    ],
+    "value": 510500,
+    "postedDate": "2026-04-13",
+    "responseDate": "2026-04-29",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Corpus Christi, TX"
+  },
+  {
+    "id": "C0218",
+    "solicitationNumber": "80JSC0-24-R-5985",
+    "title": "Procurement of Drugs And Biologicals",
+    "description": "Brand-name-or-equal procurement for drugs and biologicals used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "6505"
+    ],
+    "value": 114500,
+    "postedDate": "2026-04-05",
+    "responseDate": "2026-06-19",
+    "setAside": "Women-Owned Small Business",
+    "location": "Robins AFB, GA"
+  },
+  {
+    "id": "C0202",
+    "solicitationNumber": "47QSMD-26-R-2735",
+    "title": "Supply of Electrical Control Equipment for Naval Operations",
+    "description": "This solicitation seeks qualified vendors to supply electrical control equipment meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "6110"
+    ],
+    "value": 55000,
+    "postedDate": "2026-04-01",
+    "responseDate": "2026-05-02",
+    "setAside": "Women-Owned Small Business",
+    "location": "Redstone Arsenal, AL"
+  },
+  {
+    "id": "C0031",
+    "solicitationNumber": "SPE1C1-26-R-0002",
+    "title": "Requirements Contract for Aircraft, Rotary Wing",
+    "description": "The Government intends to award a sole-source contract for aircraft, rotary wing to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "DLA Troop Support",
+    "fscCodes": [
+      "1520",
+      "1540",
+      "1510"
+    ],
+    "value": 38000,
+    "postedDate": "2026-04-13",
+    "responseDate": "2026-06-25",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Warner Robins, GA"
+  },
+  {
+    "id": "C0126",
+    "solicitationNumber": "W56HZV-25-R-6276",
+    "title": "Requirements Contract for Chain And Wire Rope",
+    "description": "Brand-name-or-equal procurement for chain and wire rope used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "4010"
+    ],
+    "value": 4438500,
+    "postedDate": "2026-03-25",
+    "responseDate": "2026-06-01",
+    "setAside": "Full and Open Competition",
+    "location": "Albany, GA"
+  },
+  {
+    "id": "C0008",
+    "solicitationNumber": "FA8601-25-R-5975",
+    "title": "Guns, Over 30MM Up To 75MM — Depot-Level Maintenance",
+    "description": "Commercial-item acquisition under FAR Part 12 for guns, over 30mm up to 75mm. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "1010"
+    ],
+    "value": 9000,
+    "postedDate": "2026-04-11",
+    "responseDate": "2026-05-12",
+    "setAside": "Full and Open Competition",
+    "location": "Redstone Arsenal, AL"
+  },
+  {
+    "id": "C0200",
+    "solicitationNumber": "SPE1C1-25-R-4836",
+    "title": "Semiconductor Devices And Associated Hardware — Forecasted Demand FY26",
+    "description": "Firm-fixed-price IDIQ for semiconductor devices and associated hardware. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "DLA Troop Support",
+    "fscCodes": [
+      "5961"
+    ],
+    "value": 17000,
+    "postedDate": "2026-03-28",
+    "responseDate": "2026-05-26",
+    "setAside": "Women-Owned Small Business",
+    "location": "Crane, IN"
+  },
+  {
+    "id": "C0221",
+    "solicitationNumber": "47QSMD-26-R-7229",
+    "title": "Supply of Drugs And Biologicals for Naval Operations",
+    "description": "Commercial-item acquisition under FAR Part 12 for drugs and biologicals. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "6505",
+      "6510",
+      "6530"
+    ],
+    "value": 1018000,
+    "postedDate": "2026-04-06",
+    "responseDate": "2026-06-14",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Philadelphia, PA"
+  },
+  {
+    "id": "C0198",
+    "solicitationNumber": "W56HZV-25-R-0199",
+    "title": "Semiconductor Devices And Associated Hardware — Forecasted Demand FY26",
+    "description": "Firm-fixed-price IDIQ for semiconductor devices and associated hardware. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "5961",
+      "5935"
+    ],
+    "value": 184000,
+    "postedDate": "2026-04-18",
+    "responseDate": "2026-06-22",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Redstone Arsenal, AL"
+  },
+  {
+    "id": "C0203",
+    "solicitationNumber": "70Z03-26-R-8506",
+    "title": "Electrical Control Equipment — Spare Parts",
+    "description": "The U.S. Coast Guard requires a reliable source for electrical control equipment. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "6110",
+      "6130",
+      "6145"
+    ],
+    "value": 798000,
+    "postedDate": "2026-04-06",
+    "responseDate": "2026-06-09",
+    "setAside": "Full and Open Competition",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0107",
+    "solicitationNumber": "70Z03-25-R-5380",
+    "title": "Procurement of Lathes",
+    "description": "Brand-name-or-equal procurement for lathes used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "3416"
+    ],
+    "value": 343000,
+    "postedDate": "2026-03-23",
+    "responseDate": "2026-06-29",
+    "setAside": "8(a) Competitive",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0070",
+    "solicitationNumber": "SPE4A5-26-R-9631",
+    "title": "Ship And Boat Propulsion Components — Depot-Level Maintenance",
+    "description": "This solicitation seeks qualified vendors to supply ship and boat propulsion components meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "2010"
+    ],
+    "value": 31500,
+    "postedDate": "2026-04-03",
+    "responseDate": "2026-06-01",
+    "setAside": "8(a) Competitive",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0252",
+    "solicitationNumber": "M67004-26-R-4359",
+    "title": "Plate, Sheet, Strip, And Foil; Nonferrous Base Metal — Replacement Program",
+    "description": "Brand-name-or-equal procurement for plate, sheet, strip, and foil; nonferrous base metal used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "9535"
+    ],
+    "value": 16000,
+    "postedDate": "2026-03-31",
+    "responseDate": "2026-06-10",
+    "setAside": "Women-Owned Small Business",
+    "location": "Rock Island, IL"
+  },
+  {
+    "id": "C0119",
+    "solicitationNumber": "70RSAT-24-R-4501",
+    "title": "Blocks, Tackle, Rigging, And Slings for Fleet Sustainment",
+    "description": "This solicitation seeks qualified vendors to supply blocks, tackle, rigging, and slings meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "3940",
+      "3915",
+      "3950"
+    ],
+    "value": 1322500,
+    "postedDate": "2026-04-13",
+    "responseDate": "2026-06-06",
+    "setAside": "Small Business Set-Aside",
+    "location": "Corpus Christi, TX"
+  },
+  {
+    "id": "C0099",
+    "solicitationNumber": "SPE7LX-26-R-5622",
+    "title": "Requirements Contract for Torque Converters And Speed Changers",
+    "description": "Firm-fixed-price IDIQ for torque converters and speed changers. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "3010",
+      "3030"
+    ],
+    "value": 104000,
+    "postedDate": "2026-04-17",
+    "responseDate": "2026-05-29",
+    "setAside": "Women-Owned Small Business",
+    "location": "Red River Army Depot, TX"
+  },
+  {
+    "id": "C0155",
+    "solicitationNumber": "SPE4A5-25-R-9302",
+    "title": "Screws — Forecasted Demand FY26",
+    "description": "This solicitation seeks qualified vendors to supply screws meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "5305",
+      "5335",
+      "5342"
+    ],
+    "value": 65000,
+    "postedDate": "2026-04-01",
+    "responseDate": "2026-05-08",
+    "setAside": "8(a) Competitive",
+    "location": "Tobyhanna, PA"
+  },
+  {
+    "id": "C0230",
+    "solicitationNumber": "70Z03-26-R-4063",
+    "title": "Chemicals — IDIQ",
+    "description": "The Government intends to award a sole-source contract for chemicals to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "6810",
+      "6840",
+      "6850"
+    ],
+    "value": 701000,
+    "postedDate": "2026-04-20",
+    "responseDate": "2026-07-04",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0047",
+    "solicitationNumber": "80JSC0-26-R-8749",
+    "title": "Aircraft Landing Gear Components — Forecasted Demand FY26",
+    "description": "This solicitation seeks qualified vendors to supply aircraft landing gear components meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "1620"
+    ],
+    "value": 1109000,
+    "postedDate": "2026-03-29",
+    "responseDate": "2026-05-27",
+    "setAside": "Sole Source",
+    "location": "Hill AFB, UT"
+  },
+  {
+    "id": "C0205",
+    "solicitationNumber": "70RSAT-25-R-9212",
+    "title": "Generators And Generator Sets, Electrical for Fleet Sustainment",
+    "description": "Firm-fixed-price IDIQ for generators and generator sets, electrical. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "6115"
+    ],
+    "value": 174500,
+    "postedDate": "2026-04-10",
+    "responseDate": "2026-04-26",
+    "setAside": "8(a) Competitive",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0122",
+    "solicitationNumber": "80JSC0-24-R-9202",
+    "title": "Supply of Chain And Wire Rope for Naval Operations",
+    "description": "Firm-fixed-price IDIQ for chain and wire rope. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "4010",
+      "4030"
+    ],
+    "value": 9500,
+    "postedDate": "2026-04-09",
+    "responseDate": "2026-05-30",
+    "setAside": "Sole Source",
+    "location": "Albany, GA"
+  },
+  {
+    "id": "C0079",
+    "solicitationNumber": "80JSC0-24-R-1945",
+    "title": "Vehicular Cab, Body, And Frame Structural Components — Replacement Program",
+    "description": "Brand-name-or-equal procurement for vehicular cab, body, and frame structural components used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "2510",
+      "2541",
+      "2520"
+    ],
+    "value": 582000,
+    "postedDate": "2026-03-26",
+    "responseDate": "2026-04-29",
+    "setAside": "Full and Open Competition",
+    "location": "Philadelphia, PA"
+  },
+  {
+    "id": "C0181",
+    "solicitationNumber": "W56HZV-26-R-9825",
+    "title": "Resistors — Repair and Overhaul",
+    "description": "This solicitation seeks qualified vendors to supply resistors meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "5905",
+      "5915"
+    ],
+    "value": 215500,
+    "postedDate": "2026-03-28",
+    "responseDate": "2026-05-31",
+    "setAside": "8(a) Competitive",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0034",
+    "solicitationNumber": "FA8601-26-R-2940",
+    "title": "Aircraft, Rotary Wing — IDIQ",
+    "description": "Commercial-item acquisition under FAR Part 12 for aircraft, rotary wing. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "1520",
+      "1560",
+      "1540"
+    ],
+    "value": 5500,
+    "postedDate": "2026-03-25",
+    "responseDate": "2026-05-22",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Tobyhanna, PA"
+  },
+  {
+    "id": "C0083",
+    "solicitationNumber": "SPE4A5-24-R-4010",
+    "title": "Vehicular Furniture And Accessories — Depot-Level Maintenance",
+    "description": "This solicitation seeks qualified vendors to supply vehicular furniture and accessories meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "2540"
+    ],
+    "value": 54500,
+    "postedDate": "2026-04-18",
+    "responseDate": "2026-06-10",
+    "setAside": "8(a) Competitive",
+    "location": "Yorktown, VA"
+  },
+  {
+    "id": "C0195",
+    "solicitationNumber": "N00383-25-R-4654",
+    "title": "Relays And Solenoids — Depot-Level Maintenance",
+    "description": "The Government intends to award a sole-source contract for relays and solenoids to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "U.S. Navy — NAVSUP",
+    "fscCodes": [
+      "5945"
+    ],
+    "value": 21500,
+    "postedDate": "2026-03-27",
+    "responseDate": "2026-05-15",
+    "setAside": "Women-Owned Small Business",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0077",
+    "solicitationNumber": "N00019-26-R-9840",
+    "title": "Trucks And Truck Tractors, Wheeled — Replacement Program",
+    "description": "This solicitation seeks qualified vendors to supply trucks and truck tractors, wheeled meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "2320",
+      "2350"
+    ],
+    "value": 13000,
+    "postedDate": "2026-04-04",
+    "responseDate": "2026-05-02",
+    "setAside": "Sole Source",
+    "location": "Aberdeen Proving Ground, MD"
+  },
+  {
+    "id": "C0084",
+    "solicitationNumber": "SPE4A5-26-R-6573",
+    "title": "Vehicular Furniture And Accessories — Repair and Overhaul",
+    "description": "Commercial-item acquisition under FAR Part 12 for vehicular furniture and accessories. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "2540",
+      "2520",
+      "2541"
+    ],
+    "value": 31000,
+    "postedDate": "2026-04-08",
+    "responseDate": "2026-06-02",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0105",
+    "solicitationNumber": "36C24E-24-R-4351",
+    "title": "Miscellaneous Power Transmission Equipment for Fleet Sustainment",
+    "description": "Commercial-item acquisition under FAR Part 12 for miscellaneous power transmission equipment. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "Department of Veterans Affairs",
+    "fscCodes": [
+      "3040"
+    ],
+    "value": 5500,
+    "postedDate": "2026-03-25",
+    "responseDate": "2026-05-23",
+    "setAside": "Women-Owned Small Business",
+    "location": "Philadelphia, PA"
+  },
+  {
+    "id": "C0046",
+    "solicitationNumber": "SPE4A5-26-R-5542",
+    "title": "Supply of Aircraft Landing Gear Components for Naval Operations",
+    "description": "The DLA Aviation requires a reliable source for aircraft landing gear components. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "1620",
+      "1640",
+      "1660"
+    ],
+    "value": 1059000,
+    "postedDate": "2026-03-28",
+    "responseDate": "2026-05-07",
+    "setAside": "Women-Owned Small Business",
+    "location": "Rock Island, IL"
+  },
+  {
+    "id": "C0152",
+    "solicitationNumber": "N00383-25-R-0336",
+    "title": "Screws — Forecasted Demand FY26",
+    "description": "The Government intends to award a sole-source contract for screws to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "U.S. Navy — NAVSUP",
+    "fscCodes": [
+      "5305",
+      "5360"
+    ],
+    "value": 6000,
+    "postedDate": "2026-04-17",
+    "responseDate": "2026-05-13",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0199",
+    "solicitationNumber": "M67004-24-R-5631",
+    "title": "Semiconductor Devices And Associated Hardware — Forecasted Demand FY26",
+    "description": "Brand-name-or-equal procurement for semiconductor devices and associated hardware used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "5961",
+      "5995"
+    ],
+    "value": 669500,
+    "postedDate": "2026-04-16",
+    "responseDate": "2026-05-28",
+    "setAside": "Small Business Set-Aside",
+    "location": "Philadelphia, PA"
+  },
+  {
+    "id": "C0104",
+    "solicitationNumber": "70RSAT-26-R-1908",
+    "title": "Miscellaneous Power Transmission Equipment — Repair and Overhaul",
+    "description": "This solicitation seeks qualified vendors to supply miscellaneous power transmission equipment meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "3040",
+      "3020"
+    ],
+    "value": 6000,
+    "postedDate": "2026-04-07",
+    "responseDate": "2026-04-28",
+    "setAside": "Women-Owned Small Business",
+    "location": "Hill AFB, UT"
+  },
+  {
+    "id": "C0097",
+    "solicitationNumber": "47QSMD-26-R-9321",
+    "title": "Gas Turbines And Jet Engines, Aircraft, Prime Moving; And Components for Fleet Sustainment",
+    "description": "The GSA — Federal Acquisition Service requires a reliable source for gas turbines and jet engines, aircraft, prime moving; and components. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "2840"
+    ],
+    "value": 129500,
+    "postedDate": "2026-03-27",
+    "responseDate": "2026-06-30",
+    "setAside": "Full and Open Competition",
+    "location": "Tobyhanna, PA"
+  },
+  {
+    "id": "C0132",
+    "solicitationNumber": "70RSAT-25-R-1301",
+    "title": "Requirements Contract for Fittings For Rope, Cable, And Chain",
+    "description": "Firm-fixed-price IDIQ for fittings for rope, cable, and chain. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "4030",
+      "4010"
+    ],
+    "value": 540000,
+    "postedDate": "2026-04-17",
+    "responseDate": "2026-07-03",
+    "setAside": "Sole Source",
+    "location": "Tinker AFB, OK"
+  },
+  {
+    "id": "C0237",
+    "solicitationNumber": "M67004-26-R-0601",
+    "title": "Armor, Personal — Spare Parts",
+    "description": "This solicitation seeks qualified vendors to supply armor, personal meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "8470",
+      "8435"
+    ],
+    "value": 6000,
+    "postedDate": "2026-03-24",
+    "responseDate": "2026-05-20",
+    "setAside": "Sole Source",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0089",
+    "solicitationNumber": "SPE4A5-24-R-2412",
+    "title": "Gasoline Reciprocating Engines, Aircraft Prime Mover; And Components — Spare Parts",
+    "description": "The DLA Aviation requires a reliable source for gasoline reciprocating engines, aircraft prime mover; and components. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "2810",
+      "2825",
+      "2835"
+    ],
+    "value": 109000,
+    "postedDate": "2026-04-03",
+    "responseDate": "2026-05-15",
+    "setAside": "Full and Open Competition",
+    "location": "Robins AFB, GA"
+  },
+  {
+    "id": "C0085",
+    "solicitationNumber": "SPE1C1-25-R-0989",
+    "title": "Vehicular Furniture And Accessories — Spare Parts",
+    "description": "The Government intends to award a sole-source contract for vehicular furniture and accessories to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "DLA Troop Support",
+    "fscCodes": [
+      "2540"
+    ],
+    "value": 619000,
+    "postedDate": "2026-03-26",
+    "responseDate": "2026-06-04",
+    "setAside": "Full and Open Competition",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0096",
+    "solicitationNumber": "M67004-26-R-1011",
+    "title": "Gas Turbines And Jet Engines, Aircraft, Prime Moving; And Components — Spare Parts",
+    "description": "Firm-fixed-price IDIQ for gas turbines and jet engines, aircraft, prime moving; and components. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "2840",
+      "2805",
+      "2825"
+    ],
+    "value": 262000,
+    "postedDate": "2026-04-04",
+    "responseDate": "2026-06-17",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0175",
+    "solicitationNumber": "M67004-25-R-0827",
+    "title": "Requirements Contract for Hardware, Commercial",
+    "description": "The Government intends to award a sole-source contract for hardware, commercial to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "5340",
+      "5315",
+      "5307"
+    ],
+    "value": 3603500,
+    "postedDate": "2026-04-07",
+    "responseDate": "2026-05-17",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Philadelphia, PA"
+  },
+  {
+    "id": "C0030",
+    "solicitationNumber": "FA8601-25-R-2546",
+    "title": "Aircraft, Rotary Wing — Depot-Level Maintenance",
+    "description": "This solicitation seeks qualified vendors to supply aircraft, rotary wing meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "1520",
+      "1510"
+    ],
+    "value": 2627000,
+    "postedDate": "2026-03-31",
+    "responseDate": "2026-05-29",
+    "setAside": "8(a) Competitive",
+    "location": "Philadelphia, PA"
+  },
+  {
+    "id": "C0249",
+    "solicitationNumber": "70RSAT-24-R-4315",
+    "title": "Supply of Wire, Nonelectrical, Nonferrous Base Metal for Naval Operations",
+    "description": "The Department of Homeland Security requires a reliable source for wire, nonelectrical, nonferrous base metal. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "9525",
+      "9515"
+    ],
+    "value": 7500,
+    "postedDate": "2026-04-03",
+    "responseDate": "2026-06-23",
+    "setAside": "Full and Open Competition",
+    "location": "Norfolk, VA"
+  },
+  {
+    "id": "C0210",
+    "solicitationNumber": "N00019-26-R-2075",
+    "title": "Supply of Wire And Cable, Electrical for Naval Operations",
+    "description": "The U.S. Navy — NAVAIR requires a reliable source for wire and cable, electrical. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "6145",
+      "6125"
+    ],
+    "value": 938000,
+    "postedDate": "2026-04-04",
+    "responseDate": "2026-05-28",
+    "setAside": "8(a) Competitive",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0012",
+    "solicitationNumber": "SPE7LX-24-R-8402",
+    "title": "Ammunition, Through 30MM — Depot-Level Maintenance",
+    "description": "Commercial-item acquisition under FAR Part 12 for ammunition, through 30mm. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "1305"
+    ],
+    "value": 64000,
+    "postedDate": "2026-04-11",
+    "responseDate": "2026-05-27",
+    "setAside": "Women-Owned Small Business",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0159",
+    "solicitationNumber": "FA8601-25-R-1226",
+    "title": "Bolts for Fleet Sustainment",
+    "description": "The Government intends to award a sole-source contract for bolts to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "5306"
+    ],
+    "value": 971000,
+    "postedDate": "2026-04-20",
+    "responseDate": "2026-05-14",
+    "setAside": "8(a) Competitive",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0209",
+    "solicitationNumber": "47QSMD-25-R-4392",
+    "title": "Converters, Electrical, Nonrotating — Repair and Overhaul",
+    "description": "This solicitation seeks qualified vendors to supply converters, electrical, nonrotating meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "6130"
+    ],
+    "value": 2651500,
+    "postedDate": "2026-03-29",
+    "responseDate": "2026-06-14",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Norfolk, VA"
+  },
+  {
+    "id": "C0039",
+    "solicitationNumber": "70RSAT-24-R-0215",
+    "title": "Airframe Structural Components — Repair and Overhaul",
+    "description": "Firm-fixed-price IDIQ for airframe structural components. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "1560",
+      "1550",
+      "1555"
+    ],
+    "value": 851500,
+    "postedDate": "2026-04-16",
+    "responseDate": "2026-05-09",
+    "setAside": "8(a) Competitive",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0003",
+    "solicitationNumber": "W56HZV-25-R-7432",
+    "title": "Guns, Through 30MM — Forecasted Demand FY26",
+    "description": "This solicitation seeks qualified vendors to supply guns, through 30mm meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "1005",
+      "1090"
+    ],
+    "value": 624000,
+    "postedDate": "2026-03-22",
+    "responseDate": "2026-06-21",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0216",
+    "solicitationNumber": "70Z03-24-R-2593",
+    "title": "Supply of Miscellaneous Electric Power And Distribution Equipment for Naval Operations",
+    "description": "The U.S. Coast Guard requires a reliable source for miscellaneous electric power and distribution equipment. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "6150"
+    ],
+    "value": 881500,
+    "postedDate": "2026-04-13",
+    "responseDate": "2026-06-09",
+    "setAside": "Small Business Set-Aside",
+    "location": "Crane, IN"
+  },
+  {
+    "id": "C0167",
+    "solicitationNumber": "36C24E-25-R-6918",
+    "title": "Supply of Nails, Machine Keys, And Pins for Naval Operations",
+    "description": "This solicitation seeks qualified vendors to supply nails, machine keys, and pins meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "Department of Veterans Affairs",
+    "fscCodes": [
+      "5315",
+      "5310"
+    ],
+    "value": 3827500,
+    "postedDate": "2026-04-12",
+    "responseDate": "2026-06-23",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0043",
+    "solicitationNumber": "FA8601-25-R-5696",
+    "title": "Aircraft Landing Gear Components — Forecasted Demand FY26",
+    "description": "Firm-fixed-price IDIQ for aircraft landing gear components. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "1620",
+      "1660"
+    ],
+    "value": 32500,
+    "postedDate": "2026-03-30",
+    "responseDate": "2026-05-13",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Hill AFB, UT"
+  },
+  {
+    "id": "C0151",
+    "solicitationNumber": "W56HZV-25-R-6047",
+    "title": "Valves, Nonpowered — Spare Parts",
+    "description": "The U.S. Army — TACOM requires a reliable source for valves, nonpowered. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "4820",
+      "4810"
+    ],
+    "value": 2222500,
+    "postedDate": "2026-03-28",
+    "responseDate": "2026-06-30",
+    "setAside": "Small Business Set-Aside",
+    "location": "Norfolk, VA"
+  },
+  {
+    "id": "C0004",
+    "solicitationNumber": "36C24E-24-R-8267",
+    "title": "Guns, Over 30MM Up To 75MM — Spare Parts",
+    "description": "Commercial-item acquisition under FAR Part 12 for guns, over 30mm up to 75mm. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "Department of Veterans Affairs",
+    "fscCodes": [
+      "1010",
+      "1035",
+      "1015"
+    ],
+    "value": 24500,
+    "postedDate": "2026-03-22",
+    "responseDate": "2026-06-20",
+    "setAside": "Full and Open Competition",
+    "location": "Robins AFB, GA"
+  },
+  {
+    "id": "C0032",
+    "solicitationNumber": "N00019-26-R-7626",
+    "title": "Aircraft, Rotary Wing — Forecasted Demand FY26",
+    "description": "Brand-name-or-equal procurement for aircraft, rotary wing used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "1520",
+      "1540",
+      "1555"
+    ],
+    "value": 45000,
+    "postedDate": "2026-03-27",
+    "responseDate": "2026-05-01",
+    "setAside": "Women-Owned Small Business",
+    "location": "Tinker AFB, OK"
+  },
+  {
+    "id": "C0178",
+    "solicitationNumber": "70Z03-26-R-2496",
+    "title": "Coil, Flat, Leaf, And Wire Springs — IDIQ",
+    "description": "The U.S. Coast Guard requires a reliable source for coil, flat, leaf, and wire springs. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "5360"
+    ],
+    "value": 34000,
+    "postedDate": "2026-03-30",
+    "responseDate": "2026-05-13",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Wright-Patterson AFB, OH"
+  },
+  {
+    "id": "C0072",
+    "solicitationNumber": "W91CRB-25-R-7995",
+    "title": "Ship And Boat Propulsion Components — Replacement Program",
+    "description": "Firm-fixed-price IDIQ for ship and boat propulsion components. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "U.S. Army — ACC-APG",
+    "fscCodes": [
+      "2010",
+      "2090"
+    ],
+    "value": 1965000,
+    "postedDate": "2026-04-08",
+    "responseDate": "2026-06-24",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Albany, GA"
+  },
+  {
+    "id": "C0002",
+    "solicitationNumber": "SPE4A5-26-R-4913",
+    "title": "Supply of Guns, Through 30MM for Naval Operations",
+    "description": "Firm-fixed-price IDIQ for guns, through 30mm. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "1005"
+    ],
+    "value": 227500,
+    "postedDate": "2026-03-24",
+    "responseDate": "2026-06-30",
+    "setAside": "Small Business Set-Aside",
+    "location": "Red River Army Depot, TX"
+  },
+  {
+    "id": "C0162",
+    "solicitationNumber": "SPE7LX-25-R-1012",
+    "title": "Requirements Contract for Nuts And Washers",
+    "description": "Brand-name-or-equal procurement for nuts and washers used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "5310",
+      "5350"
+    ],
+    "value": 296000,
+    "postedDate": "2026-04-06",
+    "responseDate": "2026-04-30",
+    "setAside": "Full and Open Competition",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0005",
+    "solicitationNumber": "36C24E-25-R-9943",
+    "title": "Guns, Over 30MM Up To 75MM for Fleet Sustainment",
+    "description": "Firm-fixed-price IDIQ for guns, over 30mm up to 75mm. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "Department of Veterans Affairs",
+    "fscCodes": [
+      "1010",
+      "1075",
+      "1040"
+    ],
+    "value": 2250000,
+    "postedDate": "2026-04-19",
+    "responseDate": "2026-04-26",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Warner Robins, GA"
+  },
+  {
+    "id": "C0117",
+    "solicitationNumber": "W56HZV-24-R-9721",
+    "title": "Mining, Rock Drilling, Earth Boring, And Related Equipment — Repair and Overhaul",
+    "description": "The Government intends to award a sole-source contract for mining, rock drilling, earth boring, and related equipment to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "3820",
+      "3815",
+      "3835"
+    ],
+    "value": 2073500,
+    "postedDate": "2026-03-23",
+    "responseDate": "2026-05-22",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Corpus Christi, TX"
+  },
+  {
+    "id": "C0208",
+    "solicitationNumber": "W91CRB-26-R-7684",
+    "title": "Converters, Electrical, Nonrotating for Fleet Sustainment",
+    "description": "Firm-fixed-price IDIQ for converters, electrical, nonrotating. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "U.S. Army — ACC-APG",
+    "fscCodes": [
+      "6130",
+      "6116"
+    ],
+    "value": 148000,
+    "postedDate": "2026-03-30",
+    "responseDate": "2026-05-02",
+    "setAside": "Sole Source",
+    "location": "Tobyhanna, PA"
+  },
+  {
+    "id": "C0086",
+    "solicitationNumber": "70RSAT-24-R-2073",
+    "title": "Gasoline Reciprocating Engines, Except Aircraft; And Components — Depot-Level Maintenance",
+    "description": "The Department of Homeland Security requires a reliable source for gasoline reciprocating engines, except aircraft; and components. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "2805"
+    ],
+    "value": 60000,
+    "postedDate": "2026-03-28",
+    "responseDate": "2026-06-29",
+    "setAside": "Small Business Set-Aside",
+    "location": "Aberdeen Proving Ground, MD"
+  },
+  {
+    "id": "C0123",
+    "solicitationNumber": "80JSC0-25-R-7529",
+    "title": "Chain And Wire Rope — Spare Parts",
+    "description": "Brand-name-or-equal procurement for chain and wire rope used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "4010",
+      "4020"
+    ],
+    "value": 1941000,
+    "postedDate": "2026-04-10",
+    "responseDate": "2026-07-05",
+    "setAside": "Full and Open Competition",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0041",
+    "solicitationNumber": "SPE1C1-24-R-1819",
+    "title": "Requirements Contract for Aircraft Propellers And Components",
+    "description": "Commercial-item acquisition under FAR Part 12 for aircraft propellers and components. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "DLA Troop Support",
+    "fscCodes": [
+      "1610"
+    ],
+    "value": 471000,
+    "postedDate": "2026-04-19",
+    "responseDate": "2026-05-10",
+    "setAside": "Full and Open Competition",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0078",
+    "solicitationNumber": "SPE7LX-26-R-2008",
+    "title": "Trucks And Truck Tractors, Wheeled — Forecasted Demand FY26",
+    "description": "Firm-fixed-price IDIQ for trucks and truck tractors, wheeled. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "2320"
+    ],
+    "value": 1743500,
+    "postedDate": "2026-04-02",
+    "responseDate": "2026-06-25",
+    "setAside": "Full and Open Competition",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0219",
+    "solicitationNumber": "80JSC0-24-R-7024",
+    "title": "Supply of Drugs And Biologicals for Naval Operations",
+    "description": "Commercial-item acquisition under FAR Part 12 for drugs and biologicals. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "6505",
+      "6510",
+      "6506"
+    ],
+    "value": 3000500,
+    "postedDate": "2026-04-19",
+    "responseDate": "2026-05-12",
+    "setAside": "Small Business Set-Aside",
+    "location": "Hill AFB, UT"
+  },
+  {
+    "id": "C0035",
+    "solicitationNumber": "70Z03-26-R-8549",
+    "title": "Gliders — Depot-Level Maintenance",
+    "description": "This solicitation seeks qualified vendors to supply gliders meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "1540"
+    ],
+    "value": 22000,
+    "postedDate": "2026-04-11",
+    "responseDate": "2026-06-25",
+    "setAside": "Sole Source",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0088",
+    "solicitationNumber": "N00019-25-R-4530",
+    "title": "Gasoline Reciprocating Engines, Aircraft Prime Mover; And Components — Spare Parts",
+    "description": "The U.S. Navy — NAVAIR requires a reliable source for gasoline reciprocating engines, aircraft prime mover; and components. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "2810",
+      "2895"
+    ],
+    "value": 19500,
+    "postedDate": "2026-04-12",
+    "responseDate": "2026-07-01",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0138",
+    "solicitationNumber": "N00019-26-R-2013",
+    "title": "Procurement of Hose And Flexible Tubing",
+    "description": "The U.S. Navy — NAVAIR requires a reliable source for hose and flexible tubing. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "4720",
+      "4730",
+      "4710"
+    ],
+    "value": 2652000,
+    "postedDate": "2026-04-09",
+    "responseDate": "2026-05-29",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Red River Army Depot, TX"
+  },
+  {
+    "id": "C0113",
+    "solicitationNumber": "80JSC0-25-R-7137",
+    "title": "Bending And Forming Machines — Depot-Level Maintenance",
+    "description": "The Government intends to award a sole-source contract for bending and forming machines to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "3441",
+      "3442"
+    ],
+    "value": 4273000,
+    "postedDate": "2026-04-14",
+    "responseDate": "2026-06-18",
+    "setAside": "HUBZone Set-Aside",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0211",
+    "solicitationNumber": "W56HZV-25-R-7324",
+    "title": "Wire And Cable, Electrical — Replacement Program",
+    "description": "The U.S. Army — TACOM requires a reliable source for wire and cable, electrical. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "6145"
+    ],
+    "value": 21500,
+    "postedDate": "2026-04-19",
+    "responseDate": "2026-06-19",
+    "setAside": "Sole Source",
+    "location": "Redstone Arsenal, AL"
+  },
+  {
+    "id": "C0196",
+    "solicitationNumber": "N00383-25-R-6547",
+    "title": "Semiconductor Devices And Associated Hardware — Forecasted Demand FY26",
+    "description": "The Government intends to award a sole-source contract for semiconductor devices and associated hardware to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "U.S. Navy — NAVSUP",
+    "fscCodes": [
+      "5961",
+      "5977"
+    ],
+    "value": 6000,
+    "postedDate": "2026-04-17",
+    "responseDate": "2026-05-26",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0222",
+    "solicitationNumber": "80JSC0-25-R-2811",
+    "title": "Medical And Surgical Instruments, Equipment, And Supplies — IDIQ",
+    "description": "The Government intends to award a sole-source contract for medical and surgical instruments, equipment, and supplies to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "6515",
+      "6509"
+    ],
+    "value": 85500,
+    "postedDate": "2026-04-01",
+    "responseDate": "2026-06-21",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Yorktown, VA"
+  },
+  {
+    "id": "C0076",
+    "solicitationNumber": "N00019-26-R-4079",
+    "title": "Trucks And Truck Tractors, Wheeled — Repair and Overhaul",
+    "description": "This solicitation seeks qualified vendors to supply trucks and truck tractors, wheeled meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "2320"
+    ],
+    "value": 9500,
+    "postedDate": "2026-03-30",
+    "responseDate": "2026-06-06",
+    "setAside": "8(a) Competitive",
+    "location": "Tinker AFB, OK"
+  },
+  {
+    "id": "C0158",
+    "solicitationNumber": "FA8601-25-R-6506",
+    "title": "Requirements Contract for Bolts",
+    "description": "Brand-name-or-equal procurement for bolts used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "5306",
+      "5335",
+      "5342"
+    ],
+    "value": 94000,
+    "postedDate": "2026-04-09",
+    "responseDate": "2026-04-30",
+    "setAside": "8(a) Competitive",
+    "location": "Crane, IN"
+  },
+  {
+    "id": "C0036",
+    "solicitationNumber": "W91CRB-24-R-4971",
+    "title": "Gliders for Fleet Sustainment",
+    "description": "Commercial-item acquisition under FAR Part 12 for gliders. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Army — ACC-APG",
+    "fscCodes": [
+      "1540"
+    ],
+    "value": 22000,
+    "postedDate": "2026-04-05",
+    "responseDate": "2026-06-12",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Philadelphia, PA"
+  },
+  {
+    "id": "C0174",
+    "solicitationNumber": "80JSC0-25-R-1761",
+    "title": "Hardware, Commercial — Depot-Level Maintenance",
+    "description": "This solicitation seeks qualified vendors to supply hardware, commercial meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "5340",
+      "5307",
+      "5345"
+    ],
+    "value": 45000,
+    "postedDate": "2026-04-11",
+    "responseDate": "2026-07-02",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0061",
+    "solicitationNumber": "FA8601-26-R-5246",
+    "title": "Supply of Miscellaneous Aircraft Accessories And Components for Naval Operations",
+    "description": "Commercial-item acquisition under FAR Part 12 for miscellaneous aircraft accessories and components. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "1680",
+      "1677",
+      "1660"
+    ],
+    "value": 9500,
+    "postedDate": "2026-04-04",
+    "responseDate": "2026-07-03",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Aberdeen Proving Ground, MD"
+  },
+  {
+    "id": "C0171",
+    "solicitationNumber": "FA8601-26-R-2154",
+    "title": "Rivets — Replacement Program",
+    "description": "The U.S. Air Force requires a reliable source for rivets. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "5320",
+      "5342"
+    ],
+    "value": 63500,
+    "postedDate": "2026-04-14",
+    "responseDate": "2026-07-03",
+    "setAside": "Sole Source",
+    "location": "Redstone Arsenal, AL"
+  },
+  {
+    "id": "C0166",
+    "solicitationNumber": "47QSMD-25-R-6074",
+    "title": "Requirements Contract for Nails, Machine Keys, And Pins",
+    "description": "Commercial-item acquisition under FAR Part 12 for nails, machine keys, and pins. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "5315",
+      "5340",
+      "5331"
+    ],
+    "value": 184500,
+    "postedDate": "2026-03-27",
+    "responseDate": "2026-06-08",
+    "setAside": "Small Business Set-Aside",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0176",
+    "solicitationNumber": "W91CRB-25-R-7658",
+    "title": "Hardware, Commercial — Repair and Overhaul",
+    "description": "Firm-fixed-price IDIQ for hardware, commercial. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "U.S. Army — ACC-APG",
+    "fscCodes": [
+      "5340"
+    ],
+    "value": 12500,
+    "postedDate": "2026-04-03",
+    "responseDate": "2026-04-26",
+    "setAside": "Full and Open Competition",
+    "location": "Robins AFB, GA"
+  },
+  {
+    "id": "C0118",
+    "solicitationNumber": "70RSAT-25-R-1203",
+    "title": "Blocks, Tackle, Rigging, And Slings — Replacement Program",
+    "description": "This solicitation seeks qualified vendors to supply blocks, tackle, rigging, and slings meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "3940",
+      "3910",
+      "3960"
+    ],
+    "value": 7000,
+    "postedDate": "2026-04-10",
+    "responseDate": "2026-05-20",
+    "setAside": "Women-Owned Small Business",
+    "location": "Redstone Arsenal, AL"
+  },
+  {
+    "id": "C0057",
+    "solicitationNumber": "SPE1C1-26-R-0581",
+    "title": "Aircraft Air Conditioning, Heating, And Pressurizing Equipment — IDIQ",
+    "description": "The DLA Troop Support requires a reliable source for aircraft air conditioning, heating, and pressurizing equipment. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "DLA Troop Support",
+    "fscCodes": [
+      "1660"
+    ],
+    "value": 347500,
+    "postedDate": "2026-04-12",
+    "responseDate": "2026-05-23",
+    "setAside": "Small Business Set-Aside",
+    "location": "Red River Army Depot, TX"
+  },
+  {
+    "id": "C0184",
+    "solicitationNumber": "FA8601-26-R-6559",
+    "title": "Capacitors — Repair and Overhaul",
+    "description": "Brand-name-or-equal procurement for capacitors used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "5910",
+      "5955"
+    ],
+    "value": 2418000,
+    "postedDate": "2026-03-22",
+    "responseDate": "2026-06-11",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Albany, GA"
+  },
+  {
+    "id": "C0136",
+    "solicitationNumber": "M67004-26-R-8807",
+    "title": "Pipe, Tube And Rigid Tubing — Depot-Level Maintenance",
+    "description": "Firm-fixed-price IDIQ for pipe, tube and rigid tubing. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "4710",
+      "4730"
+    ],
+    "value": 33000,
+    "postedDate": "2026-04-08",
+    "responseDate": "2026-05-01",
+    "setAside": "8(a) Competitive",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0051",
+    "solicitationNumber": "80JSC0-25-R-3157",
+    "title": "Aircraft Control Cable Products — Forecasted Demand FY26",
+    "description": "The NASA — Johnson Space Center requires a reliable source for aircraft control cable products. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "1640",
+      "1615"
+    ],
+    "value": 116500,
+    "postedDate": "2026-04-07",
+    "responseDate": "2026-05-04",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Tinker AFB, OK"
+  },
+  {
+    "id": "C0115",
+    "solicitationNumber": "70RSAT-25-R-0160",
+    "title": "Mining, Rock Drilling, Earth Boring, And Related Equipment — Forecasted Demand FY26",
+    "description": "This solicitation seeks qualified vendors to supply mining, rock drilling, earth boring, and related equipment meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "3820",
+      "3810"
+    ],
+    "value": 1070000,
+    "postedDate": "2026-03-24",
+    "responseDate": "2026-05-12",
+    "setAside": "8(a) Competitive",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0207",
+    "solicitationNumber": "70Z03-26-R-8055",
+    "title": "Generators And Generator Sets, Electrical — Repair and Overhaul",
+    "description": "This solicitation seeks qualified vendors to supply generators and generator sets, electrical meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "6115",
+      "6135",
+      "6160"
+    ],
+    "value": 64000,
+    "postedDate": "2026-03-29",
+    "responseDate": "2026-05-16",
+    "setAside": "Women-Owned Small Business",
+    "location": "Robins AFB, GA"
+  },
+  {
+    "id": "C0156",
+    "solicitationNumber": "36C24E-26-R-5191",
+    "title": "Screws — Depot-Level Maintenance",
+    "description": "The Government intends to award a sole-source contract for screws to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "Department of Veterans Affairs",
+    "fscCodes": [
+      "5305"
+    ],
+    "value": 3172000,
+    "postedDate": "2026-04-01",
+    "responseDate": "2026-06-01",
+    "setAside": "Women-Owned Small Business",
+    "location": "Aberdeen Proving Ground, MD"
+  },
+  {
+    "id": "C0179",
+    "solicitationNumber": "N00019-26-R-4526",
+    "title": "Resistors — Forecasted Demand FY26",
+    "description": "The Government intends to award a sole-source contract for resistors to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "5905"
+    ],
+    "value": 935500,
+    "postedDate": "2026-03-25",
+    "responseDate": "2026-05-21",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Redstone Arsenal, AL"
+  },
+  {
+    "id": "C0009",
+    "solicitationNumber": "70Z03-25-R-3562",
+    "title": "Miscellaneous Weapons — Depot-Level Maintenance",
+    "description": "The Government intends to award a sole-source contract for miscellaneous weapons to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "1095"
+    ],
+    "value": 964000,
+    "postedDate": "2026-04-19",
+    "responseDate": "2026-07-04",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0192",
+    "solicitationNumber": "N00019-24-R-4000",
+    "title": "Relays And Solenoids — IDIQ",
+    "description": "Commercial-item acquisition under FAR Part 12 for relays and solenoids. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "5945",
+      "5996",
+      "5910"
+    ],
+    "value": 1265000,
+    "postedDate": "2026-04-02",
+    "responseDate": "2026-06-29",
+    "setAside": "Full and Open Competition",
+    "location": "Hill AFB, UT"
+  },
+  {
+    "id": "C0068",
+    "solicitationNumber": "W91CRB-26-R-9143",
+    "title": "Combat Ships And Landing Vessels for Fleet Sustainment",
+    "description": "Commercial-item acquisition under FAR Part 12 for combat ships and landing vessels. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Army — ACC-APG",
+    "fscCodes": [
+      "1905",
+      "1990"
+    ],
+    "value": 11500,
+    "postedDate": "2026-03-30",
+    "responseDate": "2026-05-04",
+    "setAside": "Women-Owned Small Business",
+    "location": "Warner Robins, GA"
+  },
+  {
+    "id": "C0073",
+    "solicitationNumber": "SPE4A5-25-R-6986",
+    "title": "Passenger Motor Vehicles — Forecasted Demand FY26",
+    "description": "This solicitation seeks qualified vendors to supply passenger motor vehicles meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "2310",
+      "2350"
+    ],
+    "value": 122000,
+    "postedDate": "2026-04-01",
+    "responseDate": "2026-06-22",
+    "setAside": "Small Business Set-Aside",
+    "location": "Corpus Christi, TX"
+  },
+  {
+    "id": "C0191",
+    "solicitationNumber": "47QSMD-25-R-2763",
+    "title": "Connectors, Electrical — Depot-Level Maintenance",
+    "description": "The GSA — Federal Acquisition Service requires a reliable source for connectors, electrical. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "5935",
+      "5975"
+    ],
+    "value": 2597000,
+    "postedDate": "2026-04-03",
+    "responseDate": "2026-06-05",
+    "setAside": "Women-Owned Small Business",
+    "location": "Corpus Christi, TX"
+  },
+  {
+    "id": "C0026",
+    "solicitationNumber": "M67004-26-R-1947",
+    "title": "Surface Use Explosive Ordnance Disposal Tools And Equipment for Fleet Sustainment",
+    "description": "The USMC — MCLB Albany requires a reliable source for surface use explosive ordnance disposal tools and equipment. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "1385",
+      "1390",
+      "1350"
+    ],
+    "value": 9500,
+    "postedDate": "2026-04-15",
+    "responseDate": "2026-05-08",
+    "setAside": "Small Business Set-Aside",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0080",
+    "solicitationNumber": "SPE7LX-24-R-5633",
+    "title": "Requirements Contract for Vehicular Cab, Body, And Frame Structural Components",
+    "description": "Brand-name-or-equal procurement for vehicular cab, body, and frame structural components used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "2510",
+      "2530",
+      "2590"
+    ],
+    "value": 152000,
+    "postedDate": "2026-03-31",
+    "responseDate": "2026-05-09",
+    "setAside": "Women-Owned Small Business",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0109",
+    "solicitationNumber": "80JSC0-26-R-1780",
+    "title": "Lathes — Forecasted Demand FY26",
+    "description": "The Government intends to award a sole-source contract for lathes to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "3416",
+      "3424"
+    ],
+    "value": 2149500,
+    "postedDate": "2026-04-20",
+    "responseDate": "2026-07-01",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Red River Army Depot, TX"
+  },
+  {
+    "id": "C0234",
+    "solicitationNumber": "70Z03-25-R-4308",
+    "title": "Procurement of Clothing, Special Purpose",
+    "description": "Commercial-item acquisition under FAR Part 12 for clothing, special purpose. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "8415",
+      "8435"
+    ],
+    "value": 8500,
+    "postedDate": "2026-03-27",
+    "responseDate": "2026-05-06",
+    "setAside": "Full and Open Competition",
+    "location": "Philadelphia, PA"
+  },
+  {
+    "id": "C0224",
+    "solicitationNumber": "70Z03-24-R-6269",
+    "title": "Supply of Dental Instruments, Equipment, And Supplies for Naval Operations",
+    "description": "Commercial-item acquisition under FAR Part 12 for dental instruments, equipment, and supplies. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "6520",
+      "6515"
+    ],
+    "value": 34500,
+    "postedDate": "2026-03-27",
+    "responseDate": "2026-04-26",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Warner Robins, GA"
+  },
+  {
+    "id": "C0223",
+    "solicitationNumber": "SPE7LX-24-R-0187",
+    "title": "Medical And Surgical Instruments, Equipment, And Supplies for Fleet Sustainment",
+    "description": "The DLA Land and Maritime requires a reliable source for medical and surgical instruments, equipment, and supplies. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "6515",
+      "6509"
+    ],
+    "value": 1125000,
+    "postedDate": "2026-04-09",
+    "responseDate": "2026-05-19",
+    "setAside": "Full and Open Competition",
+    "location": "Norfolk, VA"
+  },
+  {
+    "id": "C0044",
+    "solicitationNumber": "W91CRB-25-R-3624",
+    "title": "Aircraft Landing Gear Components — Replacement Program",
+    "description": "The U.S. Army — ACC-APG requires a reliable source for aircraft landing gear components. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Army — ACC-APG",
+    "fscCodes": [
+      "1620",
+      "1630"
+    ],
+    "value": 8000,
+    "postedDate": "2026-04-18",
+    "responseDate": "2026-06-19",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Red River Army Depot, TX"
+  },
+  {
+    "id": "C0137",
+    "solicitationNumber": "70RSAT-26-R-8684",
+    "title": "Pipe, Tube And Rigid Tubing — Spare Parts",
+    "description": "This solicitation seeks qualified vendors to supply pipe, tube and rigid tubing meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "4710",
+      "4730",
+      "4720"
+    ],
+    "value": 3775500,
+    "postedDate": "2026-04-18",
+    "responseDate": "2026-05-27",
+    "setAside": "8(a) Competitive",
+    "location": "Hill AFB, UT"
+  },
+  {
+    "id": "C0231",
+    "solicitationNumber": "SPE7LX-25-R-8351",
+    "title": "Chemicals — Replacement Program",
+    "description": "The DLA Land and Maritime requires a reliable source for chemicals. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "6810",
+      "6840",
+      "6830"
+    ],
+    "value": 7000,
+    "postedDate": "2026-04-17",
+    "responseDate": "2026-05-18",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Albany, GA"
+  },
+  {
+    "id": "C0139",
+    "solicitationNumber": "36C24E-24-R-0041",
+    "title": "Hose And Flexible Tubing for Fleet Sustainment",
+    "description": "Commercial-item acquisition under FAR Part 12 for hose and flexible tubing. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "Department of Veterans Affairs",
+    "fscCodes": [
+      "4720"
+    ],
+    "value": 119000,
+    "postedDate": "2026-03-25",
+    "responseDate": "2026-06-21",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Corpus Christi, TX"
+  },
+  {
+    "id": "C0006",
+    "solicitationNumber": "N00383-26-R-1453",
+    "title": "Guns, Over 30MM Up To 75MM — IDIQ",
+    "description": "The U.S. Navy — NAVSUP requires a reliable source for guns, over 30mm up to 75mm. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Navy — NAVSUP",
+    "fscCodes": [
+      "1010",
+      "1080",
+      "1025"
+    ],
+    "value": 80500,
+    "postedDate": "2026-04-15",
+    "responseDate": "2026-06-28",
+    "setAside": "8(a) Competitive",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0015",
+    "solicitationNumber": "SPE7LX-24-R-8776",
+    "title": "Ammunition, 75MM Through 125MM — Repair and Overhaul",
+    "description": "Commercial-item acquisition under FAR Part 12 for ammunition, 75mm through 125mm. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "1315"
+    ],
+    "value": 878500,
+    "postedDate": "2026-03-30",
+    "responseDate": "2026-06-21",
+    "setAside": "Women-Owned Small Business",
+    "location": "Hill AFB, UT"
+  },
+  {
+    "id": "C0236",
+    "solicitationNumber": "SPE7LX-24-R-5018",
+    "title": "Supply of Clothing, Special Purpose for Naval Operations",
+    "description": "Commercial-item acquisition under FAR Part 12 for clothing, special purpose. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "8415"
+    ],
+    "value": 7500,
+    "postedDate": "2026-04-09",
+    "responseDate": "2026-05-27",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Wright-Patterson AFB, OH"
+  },
+  {
+    "id": "C0033",
+    "solicitationNumber": "M67004-26-R-5291",
+    "title": "Supply of Aircraft, Rotary Wing for Naval Operations",
+    "description": "Brand-name-or-equal procurement for aircraft, rotary wing used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "1520",
+      "1540",
+      "1510"
+    ],
+    "value": 8500,
+    "postedDate": "2026-04-11",
+    "responseDate": "2026-05-12",
+    "setAside": "Sole Source",
+    "location": "Aberdeen Proving Ground, MD"
+  },
+  {
+    "id": "C0242",
+    "solicitationNumber": "N00383-26-R-3728",
+    "title": "Rubber Fabricated Materials — Depot-Level Maintenance",
+    "description": "The Government intends to award a sole-source contract for rubber fabricated materials to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "U.S. Navy — NAVSUP",
+    "fscCodes": [
+      "9320",
+      "9330",
+      "9340"
+    ],
+    "value": 36500,
+    "postedDate": "2026-03-25",
+    "responseDate": "2026-05-20",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Hill AFB, UT"
+  },
+  {
+    "id": "C0246",
+    "solicitationNumber": "80JSC0-26-R-7198",
+    "title": "Wire, Nonelectrical — Replacement Program",
+    "description": "The NASA — Johnson Space Center requires a reliable source for wire, nonelectrical. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "9505",
+      "9520"
+    ],
+    "value": 319500,
+    "postedDate": "2026-03-22",
+    "responseDate": "2026-05-28",
+    "setAside": "Full and Open Competition",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0169",
+    "solicitationNumber": "N00383-26-R-3012",
+    "title": "Rivets — Spare Parts",
+    "description": "Commercial-item acquisition under FAR Part 12 for rivets. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Navy — NAVSUP",
+    "fscCodes": [
+      "5320",
+      "5307"
+    ],
+    "value": 520000,
+    "postedDate": "2026-03-22",
+    "responseDate": "2026-05-10",
+    "setAside": "HUBZone Set-Aside",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0164",
+    "solicitationNumber": "36C24E-25-R-6470",
+    "title": "Procurement of Nuts And Washers",
+    "description": "Commercial-item acquisition under FAR Part 12 for nuts and washers. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "Department of Veterans Affairs",
+    "fscCodes": [
+      "5310",
+      "5331"
+    ],
+    "value": 112000,
+    "postedDate": "2026-04-20",
+    "responseDate": "2026-06-12",
+    "setAside": "8(a) Competitive",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0090",
+    "solicitationNumber": "FA8601-25-R-0183",
+    "title": "Gasoline Reciprocating Engines, Aircraft Prime Mover; And Components — IDIQ",
+    "description": "Commercial-item acquisition under FAR Part 12 for gasoline reciprocating engines, aircraft prime mover; and components. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "2810",
+      "2840"
+    ],
+    "value": 527000,
+    "postedDate": "2026-04-06",
+    "responseDate": "2026-05-28",
+    "setAside": "Sole Source",
+    "location": "Red River Army Depot, TX"
+  },
+  {
+    "id": "C0226",
+    "solicitationNumber": "M67004-24-R-2942",
+    "title": "In Vitro Diagnostic Substances, Reagents, Test Kits And Sets — Spare Parts",
+    "description": "This solicitation seeks qualified vendors to supply in vitro diagnostic substances, reagents, test kits and sets meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "6550",
+      "6520"
+    ],
+    "value": 320000,
+    "postedDate": "2026-04-01",
+    "responseDate": "2026-05-06",
+    "setAside": "Sole Source",
+    "location": "Tobyhanna, PA"
+  },
+  {
+    "id": "C0092",
+    "solicitationNumber": "N00019-26-R-9447",
+    "title": "Requirements Contract for Diesel Engines And Components",
+    "description": "Commercial-item acquisition under FAR Part 12 for diesel engines and components. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "2815",
+      "2845",
+      "2820"
+    ],
+    "value": 661500,
+    "postedDate": "2026-04-19",
+    "responseDate": "2026-06-26",
+    "setAside": "Full and Open Competition",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0182",
+    "solicitationNumber": "N00019-24-R-0136",
+    "title": "Procurement of Capacitors",
+    "description": "This solicitation seeks qualified vendors to supply capacitors meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "5910"
+    ],
+    "value": 393500,
+    "postedDate": "2026-03-27",
+    "responseDate": "2026-05-14",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Tinker AFB, OK"
+  },
+  {
+    "id": "C0055",
+    "solicitationNumber": "SPE4A5-26-R-0583",
+    "title": "Aircraft Hydraulic, Vacuum, And De-Icing System Components — Replacement Program",
+    "description": "Firm-fixed-price IDIQ for aircraft hydraulic, vacuum, and de-icing system components. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "1650",
+      "1630",
+      "1680"
+    ],
+    "value": 1103000,
+    "postedDate": "2026-04-10",
+    "responseDate": "2026-05-31",
+    "setAside": "Full and Open Competition",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0063",
+    "solicitationNumber": "70Z03-25-R-4049",
+    "title": "Miscellaneous Aircraft Accessories And Components — Replacement Program",
+    "description": "The U.S. Coast Guard requires a reliable source for miscellaneous aircraft accessories and components. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "1680",
+      "1660",
+      "1610"
+    ],
+    "value": 158500,
+    "postedDate": "2026-04-08",
+    "responseDate": "2026-07-05",
+    "setAside": "8(a) Competitive",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0233",
+    "solicitationNumber": "47QSMD-24-R-4869",
+    "title": "Chemicals — Replacement Program",
+    "description": "The Government intends to award a sole-source contract for chemicals to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "6810",
+      "6835",
+      "6840"
+    ],
+    "value": 270500,
+    "postedDate": "2026-04-09",
+    "responseDate": "2026-05-26",
+    "setAside": "Small Business Set-Aside",
+    "location": "Tobyhanna, PA"
+  },
+  {
+    "id": "C0180",
+    "solicitationNumber": "47QSMD-25-R-8555",
+    "title": "Procurement of Resistors",
+    "description": "The Government intends to award a sole-source contract for resistors to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "5905"
+    ],
+    "value": 12500,
+    "postedDate": "2026-04-11",
+    "responseDate": "2026-05-23",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Warner Robins, GA"
+  },
+  {
+    "id": "C0091",
+    "solicitationNumber": "47QSMD-24-R-8957",
+    "title": "Diesel Engines And Components — Forecasted Demand FY26",
+    "description": "The GSA — Federal Acquisition Service requires a reliable source for diesel engines and components. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "2815"
+    ],
+    "value": 20000,
+    "postedDate": "2026-04-19",
+    "responseDate": "2026-05-03",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0018",
+    "solicitationNumber": "SPE4A5-25-R-2813",
+    "title": "Ammunition, 75MM Through 125MM — Repair and Overhaul",
+    "description": "Brand-name-or-equal procurement for ammunition, 75mm through 125mm used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "1315"
+    ],
+    "value": 55500,
+    "postedDate": "2026-04-10",
+    "responseDate": "2026-04-26",
+    "setAside": "Small Business Set-Aside",
+    "location": "Aberdeen Proving Ground, MD"
+  },
+  {
+    "id": "C0075",
+    "solicitationNumber": "47QSMD-25-R-6215",
+    "title": "Trucks And Truck Tractors, Wheeled — IDIQ",
+    "description": "This solicitation seeks qualified vendors to supply trucks and truck tractors, wheeled meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "2320",
+      "2340",
+      "2350"
+    ],
+    "value": 5500,
+    "postedDate": "2026-04-20",
+    "responseDate": "2026-04-27",
+    "setAside": "Women-Owned Small Business",
+    "location": "Crane, IN"
+  },
+  {
+    "id": "C0212",
+    "solicitationNumber": "SPE7LX-26-R-1033",
+    "title": "Requirements Contract for Miscellaneous Electric Power And Distribution Equipment",
+    "description": "The Government intends to award a sole-source contract for miscellaneous electric power and distribution equipment to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "6150"
+    ],
+    "value": 37000,
+    "postedDate": "2026-04-13",
+    "responseDate": "2026-05-05",
+    "setAside": "8(a) Competitive",
+    "location": "Crane, IN"
+  },
+  {
+    "id": "C0172",
+    "solicitationNumber": "47QSMD-26-R-1863",
+    "title": "Rivets — Replacement Program",
+    "description": "The Government intends to award a sole-source contract for rivets to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "5320",
+      "5325"
+    ],
+    "value": 6500,
+    "postedDate": "2026-04-17",
+    "responseDate": "2026-05-30",
+    "setAside": "Sole Source",
+    "location": "Albany, GA"
+  },
+  {
+    "id": "C0028",
+    "solicitationNumber": "80JSC0-26-R-9536",
+    "title": "Aircraft, Fixed Wing — Forecasted Demand FY26",
+    "description": "The Government intends to award a sole-source contract for aircraft, fixed wing to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "1510"
+    ],
+    "value": 528500,
+    "postedDate": "2026-03-27",
+    "responseDate": "2026-06-19",
+    "setAside": "Sole Source",
+    "location": "Rock Island, IL"
+  },
+  {
+    "id": "C0127",
+    "solicitationNumber": "70RSAT-24-R-7133",
+    "title": "Procurement of Fiber Rope, Cordage, And Twine",
+    "description": "Brand-name-or-equal procurement for fiber rope, cordage, and twine used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "4020",
+      "4010",
+      "4030"
+    ],
+    "value": 69000,
+    "postedDate": "2026-03-25",
+    "responseDate": "2026-06-26",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Wright-Patterson AFB, OH"
+  },
+  {
+    "id": "C0095",
+    "solicitationNumber": "SPE1C1-26-R-3160",
+    "title": "Diesel Engines And Components for Fleet Sustainment",
+    "description": "The Government intends to award a sole-source contract for diesel engines and components to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "DLA Troop Support",
+    "fscCodes": [
+      "2815"
+    ],
+    "value": 92500,
+    "postedDate": "2026-04-12",
+    "responseDate": "2026-05-19",
+    "setAside": "8(a) Competitive",
+    "location": "Yorktown, VA"
+  },
+  {
+    "id": "C0013",
+    "solicitationNumber": "W56HZV-26-R-0208",
+    "title": "Ammunition, Through 30MM — Repair and Overhaul",
+    "description": "The U.S. Army — TACOM requires a reliable source for ammunition, through 30mm. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "1305",
+      "1337"
+    ],
+    "value": 7000,
+    "postedDate": "2026-04-18",
+    "responseDate": "2026-05-07",
+    "setAside": "Full and Open Competition",
+    "location": "Tinker AFB, OK"
+  },
+  {
+    "id": "C0247",
+    "solicitationNumber": "70Z03-25-R-7052",
+    "title": "Wire, Nonelectrical for Fleet Sustainment",
+    "description": "The U.S. Coast Guard requires a reliable source for wire, nonelectrical. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "9505"
+    ],
+    "value": 4353000,
+    "postedDate": "2026-03-25",
+    "responseDate": "2026-06-04",
+    "setAside": "8(a) Competitive",
+    "location": "Tobyhanna, PA"
+  },
+  {
+    "id": "C0029",
+    "solicitationNumber": "N00019-26-R-3244",
+    "title": "Requirements Contract for Aircraft, Fixed Wing",
+    "description": "The U.S. Navy — NAVAIR requires a reliable source for aircraft, fixed wing. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "1510",
+      "1550",
+      "1555"
+    ],
+    "value": 7000,
+    "postedDate": "2026-03-24",
+    "responseDate": "2026-05-18",
+    "setAside": "8(a) Competitive",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0239",
+    "solicitationNumber": "W56HZV-26-R-9903",
+    "title": "Requirements Contract for Armor, Personal",
+    "description": "This solicitation seeks qualified vendors to supply armor, personal meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "8470",
+      "8440",
+      "8425"
+    ],
+    "value": 547000,
+    "postedDate": "2026-04-04",
+    "responseDate": "2026-06-19",
+    "setAside": "Women-Owned Small Business",
+    "location": "Rock Island, IL"
+  },
+  {
+    "id": "C0114",
+    "solicitationNumber": "80JSC0-25-R-4992",
+    "title": "Mining, Rock Drilling, Earth Boring, And Related Equipment for Fleet Sustainment",
+    "description": "Commercial-item acquisition under FAR Part 12 for mining, rock drilling, earth boring, and related equipment. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "3820",
+      "3895",
+      "3805"
+    ],
+    "value": 1021500,
+    "postedDate": "2026-04-07",
+    "responseDate": "2026-05-23",
+    "setAside": "Sole Source",
+    "location": "Aberdeen Proving Ground, MD"
+  },
+  {
+    "id": "C0037",
+    "solicitationNumber": "SPE1C1-24-R-1106",
+    "title": "Gliders — IDIQ",
+    "description": "The Government intends to award a sole-source contract for gliders to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "DLA Troop Support",
+    "fscCodes": [
+      "1540",
+      "1560",
+      "1550"
+    ],
+    "value": 13000,
+    "postedDate": "2026-04-09",
+    "responseDate": "2026-05-22",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Crane, IN"
+  },
+  {
+    "id": "C0112",
+    "solicitationNumber": "W56HZV-25-R-1345",
+    "title": "Bending And Forming Machines — Repair and Overhaul",
+    "description": "Commercial-item acquisition under FAR Part 12 for bending and forming machines. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "3441"
+    ],
+    "value": 787500,
+    "postedDate": "2026-04-12",
+    "responseDate": "2026-06-29",
+    "setAside": "Women-Owned Small Business",
+    "location": "Red River Army Depot, TX"
+  },
+  {
+    "id": "C0217",
+    "solicitationNumber": "47QSMD-25-R-6105",
+    "title": "Drugs And Biologicals for Fleet Sustainment",
+    "description": "Firm-fixed-price IDIQ for drugs and biologicals. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "6505",
+      "6508"
+    ],
+    "value": 54500,
+    "postedDate": "2026-04-10",
+    "responseDate": "2026-06-23",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Warner Robins, GA"
+  },
+  {
+    "id": "C0170",
+    "solicitationNumber": "FA8601-25-R-8798",
+    "title": "Rivets — Forecasted Demand FY26",
+    "description": "Commercial-item acquisition under FAR Part 12 for rivets. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "5320",
+      "5350",
+      "5365"
+    ],
+    "value": 2286500,
+    "postedDate": "2026-04-08",
+    "responseDate": "2026-06-06",
+    "setAside": "Full and Open Competition",
+    "location": "Rock Island, IL"
+  },
+  {
+    "id": "C0022",
+    "solicitationNumber": "SPE1C1-26-R-0597",
+    "title": "Bombs — Repair and Overhaul",
+    "description": "Commercial-item acquisition under FAR Part 12 for bombs. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "DLA Troop Support",
+    "fscCodes": [
+      "1325",
+      "1330",
+      "1346"
+    ],
+    "value": 607000,
+    "postedDate": "2026-04-05",
+    "responseDate": "2026-05-03",
+    "setAside": "Sole Source",
+    "location": "Tobyhanna, PA"
+  },
+  {
+    "id": "C0240",
+    "solicitationNumber": "N00383-26-R-6756",
+    "title": "Requirements Contract for Armor, Personal",
+    "description": "Firm-fixed-price IDIQ for armor, personal. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "U.S. Navy — NAVSUP",
+    "fscCodes": [
+      "8470"
+    ],
+    "value": 4060500,
+    "postedDate": "2026-04-15",
+    "responseDate": "2026-06-19",
+    "setAside": "Women-Owned Small Business",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0190",
+    "solicitationNumber": "47QSMD-25-R-5505",
+    "title": "Requirements Contract for Connectors, Electrical",
+    "description": "This solicitation seeks qualified vendors to supply connectors, electrical meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "5935",
+      "5975",
+      "5996"
+    ],
+    "value": 553000,
+    "postedDate": "2026-03-27",
+    "responseDate": "2026-06-23",
+    "setAside": "Women-Owned Small Business",
+    "location": "Corpus Christi, TX"
+  },
+  {
+    "id": "C0197",
+    "solicitationNumber": "M67004-25-R-3770",
+    "title": "Semiconductor Devices And Associated Hardware — IDIQ",
+    "description": "Commercial-item acquisition under FAR Part 12 for semiconductor devices and associated hardware. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "5961"
+    ],
+    "value": 111500,
+    "postedDate": "2026-04-11",
+    "responseDate": "2026-05-21",
+    "setAside": "Full and Open Competition",
+    "location": "Corpus Christi, TX"
+  },
+  {
+    "id": "C0056",
+    "solicitationNumber": "M67004-24-R-9869",
+    "title": "Aircraft Hydraulic, Vacuum, And De-Icing System Components — IDIQ",
+    "description": "The Government intends to award a sole-source contract for aircraft hydraulic, vacuum, and de-icing system components to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "1650",
+      "1615"
+    ],
+    "value": 519500,
+    "postedDate": "2026-04-12",
+    "responseDate": "2026-06-09",
+    "setAside": "Women-Owned Small Business",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0188",
+    "solicitationNumber": "M67004-25-R-2840",
+    "title": "Requirements Contract for Switches",
+    "description": "Firm-fixed-price IDIQ for switches. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "5930",
+      "5920",
+      "5905"
+    ],
+    "value": 9000,
+    "postedDate": "2026-04-16",
+    "responseDate": "2026-06-19",
+    "setAside": "Full and Open Competition",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0228",
+    "solicitationNumber": "SPE4A5-25-R-6079",
+    "title": "In Vitro Diagnostic Substances, Reagents, Test Kits And Sets — Replacement Program",
+    "description": "Firm-fixed-price IDIQ for in vitro diagnostic substances, reagents, test kits and sets. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "6550",
+      "6505",
+      "6509"
+    ],
+    "value": 196500,
+    "postedDate": "2026-03-25",
+    "responseDate": "2026-05-08",
+    "setAside": "Full and Open Competition",
+    "location": "Warner Robins, GA"
+  },
+  {
+    "id": "C0120",
+    "solicitationNumber": "80JSC0-24-R-9044",
+    "title": "Blocks, Tackle, Rigging, And Slings — IDIQ",
+    "description": "Firm-fixed-price IDIQ for blocks, tackle, rigging, and slings. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "3940"
+    ],
+    "value": 181000,
+    "postedDate": "2026-04-09",
+    "responseDate": "2026-06-16",
+    "setAside": "Sole Source",
+    "location": "Red River Army Depot, TX"
+  },
+  {
+    "id": "C0023",
+    "solicitationNumber": "W56HZV-26-R-7694",
+    "title": "Requirements Contract for Bombs",
+    "description": "Commercial-item acquisition under FAR Part 12 for bombs. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "1325"
+    ],
+    "value": 4779500,
+    "postedDate": "2026-04-13",
+    "responseDate": "2026-05-21",
+    "setAside": "Full and Open Competition",
+    "location": "Albany, GA"
+  },
+  {
+    "id": "C0165",
+    "solicitationNumber": "36C24E-26-R-5221",
+    "title": "Supply of Nuts And Washers for Naval Operations",
+    "description": "This solicitation seeks qualified vendors to supply nuts and washers meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "Department of Veterans Affairs",
+    "fscCodes": [
+      "5310",
+      "5331"
+    ],
+    "value": 7000,
+    "postedDate": "2026-04-03",
+    "responseDate": "2026-06-05",
+    "setAside": "Women-Owned Small Business",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0020",
+    "solicitationNumber": "47QSMD-26-R-8730",
+    "title": "Bombs — Forecasted Demand FY26",
+    "description": "Commercial-item acquisition under FAR Part 12 for bombs. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "1325"
+    ],
+    "value": 101000,
+    "postedDate": "2026-03-25",
+    "responseDate": "2026-04-26",
+    "setAside": "Women-Owned Small Business",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0067",
+    "solicitationNumber": "M67004-24-R-5252",
+    "title": "Combat Ships And Landing Vessels for Fleet Sustainment",
+    "description": "This solicitation seeks qualified vendors to supply combat ships and landing vessels meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "1905",
+      "1930"
+    ],
+    "value": 62000,
+    "postedDate": "2026-04-03",
+    "responseDate": "2026-05-15",
+    "setAside": "Sole Source",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0173",
+    "solicitationNumber": "W56HZV-26-R-5734",
+    "title": "Hardware, Commercial — Depot-Level Maintenance",
+    "description": "Firm-fixed-price IDIQ for hardware, commercial. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "5340",
+      "5350",
+      "5331"
+    ],
+    "value": 66000,
+    "postedDate": "2026-03-29",
+    "responseDate": "2026-06-30",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Corpus Christi, TX"
+  },
+  {
+    "id": "C0213",
+    "solicitationNumber": "70Z03-25-R-4622",
+    "title": "Miscellaneous Electric Power And Distribution Equipment — Forecasted Demand FY26",
+    "description": "This solicitation seeks qualified vendors to supply miscellaneous electric power and distribution equipment meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "6150",
+      "6145"
+    ],
+    "value": 7500,
+    "postedDate": "2026-03-26",
+    "responseDate": "2026-06-13",
+    "setAside": "8(a) Competitive",
+    "location": "Hill AFB, UT"
+  },
+  {
+    "id": "C0059",
+    "solicitationNumber": "70Z03-26-R-8285",
+    "title": "Aircraft Air Conditioning, Heating, And Pressurizing Equipment — Depot-Level Maintenance",
+    "description": "Brand-name-or-equal procurement for aircraft air conditioning, heating, and pressurizing equipment used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "1660",
+      "1675",
+      "1640"
+    ],
+    "value": 213000,
+    "postedDate": "2026-04-20",
+    "responseDate": "2026-05-28",
+    "setAside": "Women-Owned Small Business",
+    "location": "Hill AFB, UT"
+  },
+  {
+    "id": "C0081",
+    "solicitationNumber": "SPE4A5-26-R-1809",
+    "title": "Requirements Contract for Vehicular Cab, Body, And Frame Structural Components",
+    "description": "Commercial-item acquisition under FAR Part 12 for vehicular cab, body, and frame structural components. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "2510",
+      "2520"
+    ],
+    "value": 210000,
+    "postedDate": "2026-03-31",
+    "responseDate": "2026-06-12",
+    "setAside": "Women-Owned Small Business",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0238",
+    "solicitationNumber": "SPE7LX-24-R-1920",
+    "title": "Armor, Personal — Repair and Overhaul",
+    "description": "The DLA Land and Maritime requires a reliable source for armor, personal. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "8470",
+      "8440"
+    ],
+    "value": 27500,
+    "postedDate": "2026-04-06",
+    "responseDate": "2026-05-26",
+    "setAside": "Small Business Set-Aside",
+    "location": "Wright-Patterson AFB, OH"
+  },
+  {
+    "id": "C0011",
+    "solicitationNumber": "70RSAT-25-R-6255",
+    "title": "Miscellaneous Weapons — Repair and Overhaul",
+    "description": "Firm-fixed-price IDIQ for miscellaneous weapons. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "1095"
+    ],
+    "value": 75500,
+    "postedDate": "2026-04-20",
+    "responseDate": "2026-06-22",
+    "setAside": "Full and Open Competition",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0064",
+    "solicitationNumber": "70Z03-25-R-2316",
+    "title": "Combat Ships And Landing Vessels for Fleet Sustainment",
+    "description": "Commercial-item acquisition under FAR Part 12 for combat ships and landing vessels. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "1905",
+      "1950",
+      "1910"
+    ],
+    "value": 605500,
+    "postedDate": "2026-04-11",
+    "responseDate": "2026-06-28",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Tinker AFB, OK"
+  },
+  {
+    "id": "C0024",
+    "solicitationNumber": "W91CRB-24-R-1881",
+    "title": "Surface Use Explosive Ordnance Disposal Tools And Equipment — Replacement Program",
+    "description": "Brand-name-or-equal procurement for surface use explosive ordnance disposal tools and equipment used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "U.S. Army — ACC-APG",
+    "fscCodes": [
+      "1385",
+      "1360",
+      "1395"
+    ],
+    "value": 3896500,
+    "postedDate": "2026-03-30",
+    "responseDate": "2026-06-03",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0220",
+    "solicitationNumber": "70Z03-26-R-5350",
+    "title": "Procurement of Drugs And Biologicals",
+    "description": "This solicitation seeks qualified vendors to supply drugs and biologicals meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "6505",
+      "6508"
+    ],
+    "value": 25000,
+    "postedDate": "2026-03-23",
+    "responseDate": "2026-05-02",
+    "setAside": "8(a) Competitive",
+    "location": "Philadelphia, PA"
+  },
+  {
+    "id": "C0225",
+    "solicitationNumber": "47QSMD-26-R-3075",
+    "title": "Dental Instruments, Equipment, And Supplies — Replacement Program",
+    "description": "Firm-fixed-price IDIQ for dental instruments, equipment, and supplies. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "6520",
+      "6532",
+      "6540"
+    ],
+    "value": 36000,
+    "postedDate": "2026-04-19",
+    "responseDate": "2026-05-23",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Redstone Arsenal, AL"
+  },
+  {
+    "id": "C0010",
+    "solicitationNumber": "FA8601-25-R-4000",
+    "title": "Supply of Miscellaneous Weapons for Naval Operations",
+    "description": "Commercial-item acquisition under FAR Part 12 for miscellaneous weapons. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "1095",
+      "1025"
+    ],
+    "value": 44500,
+    "postedDate": "2026-03-23",
+    "responseDate": "2026-05-03",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Hill AFB, UT"
+  },
+  {
+    "id": "C0185",
+    "solicitationNumber": "M67004-24-R-2845",
+    "title": "Capacitors — Depot-Level Maintenance",
+    "description": "This solicitation seeks qualified vendors to supply capacitors meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "5910"
+    ],
+    "value": 6000,
+    "postedDate": "2026-04-14",
+    "responseDate": "2026-07-02",
+    "setAside": "Small Business Set-Aside",
+    "location": "Warner Robins, GA"
+  },
+  {
+    "id": "C0147",
+    "solicitationNumber": "W91CRB-25-R-8996",
+    "title": "Valves, Powered — Depot-Level Maintenance",
+    "description": "Commercial-item acquisition under FAR Part 12 for valves, powered. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Army — ACC-APG",
+    "fscCodes": [
+      "4810",
+      "4820"
+    ],
+    "value": 2183500,
+    "postedDate": "2026-04-15",
+    "responseDate": "2026-06-27",
+    "setAside": "8(a) Competitive",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0087",
+    "solicitationNumber": "N00019-24-R-8100",
+    "title": "Procurement of Gasoline Reciprocating Engines, Except Aircraft; And Components",
+    "description": "The Government intends to award a sole-source contract for gasoline reciprocating engines, except aircraft; and components to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "2805",
+      "2840"
+    ],
+    "value": 906000,
+    "postedDate": "2026-04-05",
+    "responseDate": "2026-05-28",
+    "setAside": "Small Business Set-Aside",
+    "location": "Norfolk, VA"
+  },
+  {
+    "id": "C0017",
+    "solicitationNumber": "N00019-24-R-6398",
+    "title": "Ammunition, 75MM Through 125MM — Forecasted Demand FY26",
+    "description": "Commercial-item acquisition under FAR Part 12 for ammunition, 75mm through 125mm. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "1315"
+    ],
+    "value": 171500,
+    "postedDate": "2026-04-19",
+    "responseDate": "2026-05-09",
+    "setAside": "Full and Open Competition",
+    "location": "Tobyhanna, PA"
+  },
+  {
+    "id": "C0054",
+    "solicitationNumber": "70RSAT-26-R-0088",
+    "title": "Aircraft Hydraulic, Vacuum, And De-Icing System Components — Forecasted Demand FY26",
+    "description": "The Government intends to award a sole-source contract for aircraft hydraulic, vacuum, and de-icing system components to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "1650",
+      "1677"
+    ],
+    "value": 18500,
+    "postedDate": "2026-04-01",
+    "responseDate": "2026-06-03",
+    "setAside": "Full and Open Competition",
+    "location": "Redstone Arsenal, AL"
+  },
+  {
+    "id": "C0134",
+    "solicitationNumber": "N00019-26-R-3516",
+    "title": "Fittings For Rope, Cable, And Chain — Forecasted Demand FY26",
+    "description": "This solicitation seeks qualified vendors to supply fittings for rope, cable, and chain meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "4030",
+      "4020",
+      "4010"
+    ],
+    "value": 123500,
+    "postedDate": "2026-03-26",
+    "responseDate": "2026-05-16",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Crane, IN"
+  },
+  {
+    "id": "C0069",
+    "solicitationNumber": "SPE4A5-26-R-2254",
+    "title": "Ship And Boat Propulsion Components — IDIQ",
+    "description": "Firm-fixed-price IDIQ for ship and boat propulsion components. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "2010"
+    ],
+    "value": 132500,
+    "postedDate": "2026-03-27",
+    "responseDate": "2026-06-23",
+    "setAside": "Full and Open Competition",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0227",
+    "solicitationNumber": "FA8601-25-R-6475",
+    "title": "In Vitro Diagnostic Substances, Reagents, Test Kits And Sets — Spare Parts",
+    "description": "This solicitation seeks qualified vendors to supply in vitro diagnostic substances, reagents, test kits and sets meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "6550",
+      "6508"
+    ],
+    "value": 958000,
+    "postedDate": "2026-04-17",
+    "responseDate": "2026-06-21",
+    "setAside": "Women-Owned Small Business",
+    "location": "Norfolk, VA"
+  },
+  {
+    "id": "C0149",
+    "solicitationNumber": "W56HZV-26-R-0074",
+    "title": "Procurement of Valves, Nonpowered",
+    "description": "Commercial-item acquisition under FAR Part 12 for valves, nonpowered. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "4820"
+    ],
+    "value": 103000,
+    "postedDate": "2026-04-12",
+    "responseDate": "2026-05-03",
+    "setAside": "Full and Open Competition",
+    "location": "Norfolk, VA"
+  },
+  {
+    "id": "C0058",
+    "solicitationNumber": "W56HZV-25-R-8457",
+    "title": "Aircraft Air Conditioning, Heating, And Pressurizing Equipment — IDIQ",
+    "description": "This solicitation seeks qualified vendors to supply aircraft air conditioning, heating, and pressurizing equipment meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "1660"
+    ],
+    "value": 11000,
+    "postedDate": "2026-04-13",
+    "responseDate": "2026-05-10",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Crane, IN"
+  },
+  {
+    "id": "C0142",
+    "solicitationNumber": "W56HZV-24-R-2836",
+    "title": "Requirements Contract for Hose, Pipe, Tube, Lubrication, And Railing Fittings",
+    "description": "Brand-name-or-equal procurement for hose, pipe, tube, lubrication, and railing fittings used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "4730"
+    ],
+    "value": 17500,
+    "postedDate": "2026-04-18",
+    "responseDate": "2026-06-21",
+    "setAside": "8(a) Competitive",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0101",
+    "solicitationNumber": "N00383-24-R-2591",
+    "title": "Requirements Contract for Torque Converters And Speed Changers",
+    "description": "The Government intends to award a sole-source contract for torque converters and speed changers to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "U.S. Navy — NAVSUP",
+    "fscCodes": [
+      "3010"
+    ],
+    "value": 3116500,
+    "postedDate": "2026-04-02",
+    "responseDate": "2026-05-17",
+    "setAside": "Full and Open Competition",
+    "location": "Philadelphia, PA"
+  },
+  {
+    "id": "C0255",
+    "solicitationNumber": "80JSC0-26-R-4197",
+    "title": "Structural Shapes, Nonferrous Base Metal — Spare Parts",
+    "description": "This solicitation seeks qualified vendors to supply structural shapes, nonferrous base metal meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "9540",
+      "9515"
+    ],
+    "value": 20500,
+    "postedDate": "2026-03-31",
+    "responseDate": "2026-05-28",
+    "setAside": "8(a) Competitive",
+    "location": "Albany, GA"
+  },
+  {
+    "id": "C0187",
+    "solicitationNumber": "FA8601-24-R-1098",
+    "title": "Switches — Forecasted Demand FY26",
+    "description": "Commercial-item acquisition under FAR Part 12 for switches. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "5930",
+      "5975",
+      "5977"
+    ],
+    "value": 381000,
+    "postedDate": "2026-04-10",
+    "responseDate": "2026-04-27",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Rock Island, IL"
+  },
+  {
+    "id": "C0062",
+    "solicitationNumber": "SPE1C1-25-R-3927",
+    "title": "Miscellaneous Aircraft Accessories And Components — Forecasted Demand FY26",
+    "description": "Firm-fixed-price IDIQ for miscellaneous aircraft accessories and components. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "DLA Troop Support",
+    "fscCodes": [
+      "1680"
+    ],
+    "value": 565000,
+    "postedDate": "2026-04-15",
+    "responseDate": "2026-05-27",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0214",
+    "solicitationNumber": "N00383-26-R-9506",
+    "title": "Miscellaneous Electric Power And Distribution Equipment for Fleet Sustainment",
+    "description": "The U.S. Navy — NAVSUP requires a reliable source for miscellaneous electric power and distribution equipment. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Navy — NAVSUP",
+    "fscCodes": [
+      "6150",
+      "6160",
+      "6140"
+    ],
+    "value": 849500,
+    "postedDate": "2026-04-15",
+    "responseDate": "2026-06-19",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Tinker AFB, OK"
+  },
+  {
+    "id": "C0025",
+    "solicitationNumber": "70RSAT-26-R-0498",
+    "title": "Surface Use Explosive Ordnance Disposal Tools And Equipment for Fleet Sustainment",
+    "description": "Commercial-item acquisition under FAR Part 12 for surface use explosive ordnance disposal tools and equipment. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "1385",
+      "1315"
+    ],
+    "value": 5500,
+    "postedDate": "2026-04-15",
+    "responseDate": "2026-04-28",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Robins AFB, GA"
+  },
+  {
+    "id": "C0021",
+    "solicitationNumber": "80JSC0-26-R-3557",
+    "title": "Bombs for Fleet Sustainment",
+    "description": "This solicitation seeks qualified vendors to supply bombs meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "1325",
+      "1390"
+    ],
+    "value": 863500,
+    "postedDate": "2026-03-22",
+    "responseDate": "2026-06-16",
+    "setAside": "Women-Owned Small Business",
+    "location": "Tinker AFB, OK"
+  },
+  {
+    "id": "C0071",
+    "solicitationNumber": "SPE4A5-24-R-7366",
+    "title": "Ship And Boat Propulsion Components — Replacement Program",
+    "description": "The Government intends to award a sole-source contract for ship and boat propulsion components to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "2010"
+    ],
+    "value": 14500,
+    "postedDate": "2026-04-10",
+    "responseDate": "2026-05-07",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Robins AFB, GA"
+  },
+  {
+    "id": "C0186",
+    "solicitationNumber": "W56HZV-26-R-4400",
+    "title": "Switches — Forecasted Demand FY26",
+    "description": "Commercial-item acquisition under FAR Part 12 for switches. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "5930",
+      "5980",
+      "5965"
+    ],
+    "value": 10000,
+    "postedDate": "2026-03-23",
+    "responseDate": "2026-05-15",
+    "setAside": "Sole Source",
+    "location": "Rock Island, IL"
+  },
+  {
+    "id": "C0074",
+    "solicitationNumber": "SPE7LX-25-R-4034",
+    "title": "Passenger Motor Vehicles for Fleet Sustainment",
+    "description": "Commercial-item acquisition under FAR Part 12 for passenger motor vehicles. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "2310",
+      "2320",
+      "2340"
+    ],
+    "value": 6000,
+    "postedDate": "2026-04-01",
+    "responseDate": "2026-06-25",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Warner Robins, GA"
+  },
+  {
+    "id": "C0065",
+    "solicitationNumber": "W56HZV-25-R-4278",
+    "title": "Combat Ships And Landing Vessels — Replacement Program",
+    "description": "The U.S. Army — TACOM requires a reliable source for combat ships and landing vessels. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "1905",
+      "1940"
+    ],
+    "value": 2570500,
+    "postedDate": "2026-04-03",
+    "responseDate": "2026-06-11",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Rock Island, IL"
+  },
+  {
+    "id": "C0045",
+    "solicitationNumber": "SPE7LX-26-R-3853",
+    "title": "Aircraft Landing Gear Components — IDIQ",
+    "description": "Firm-fixed-price IDIQ for aircraft landing gear components. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "1620",
+      "1680",
+      "1640"
+    ],
+    "value": 2147000,
+    "postedDate": "2026-03-23",
+    "responseDate": "2026-06-22",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Aberdeen Proving Ground, MD"
+  },
+  {
+    "id": "C0251",
+    "solicitationNumber": "SPE4A5-24-R-1364",
+    "title": "Plate, Sheet, Strip, And Foil; Nonferrous Base Metal — Spare Parts",
+    "description": "Brand-name-or-equal procurement for plate, sheet, strip, and foil; nonferrous base metal used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "9535",
+      "9520",
+      "9525"
+    ],
+    "value": 9500,
+    "postedDate": "2026-04-16",
+    "responseDate": "2026-06-06",
+    "setAside": "Women-Owned Small Business",
+    "location": "Albany, GA"
+  },
+  {
+    "id": "C0060",
+    "solicitationNumber": "70RSAT-24-R-8832",
+    "title": "Supply of Aircraft Air Conditioning, Heating, And Pressurizing Equipment for Naval Operations",
+    "description": "The Department of Homeland Security requires a reliable source for aircraft air conditioning, heating, and pressurizing equipment. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "1660"
+    ],
+    "value": 282500,
+    "postedDate": "2026-03-27",
+    "responseDate": "2026-04-30",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0140",
+    "solicitationNumber": "SPE4A5-25-R-3933",
+    "title": "Hose And Flexible Tubing for Fleet Sustainment",
+    "description": "The DLA Aviation requires a reliable source for hose and flexible tubing. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "4720"
+    ],
+    "value": 6500,
+    "postedDate": "2026-04-16",
+    "responseDate": "2026-06-22",
+    "setAside": "Women-Owned Small Business",
+    "location": "Wright-Patterson AFB, OH"
+  },
+  {
+    "id": "C0177",
+    "solicitationNumber": "SPE7LX-24-R-3358",
+    "title": "Supply of Coil, Flat, Leaf, And Wire Springs for Naval Operations",
+    "description": "This solicitation seeks qualified vendors to supply coil, flat, leaf, and wire springs meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "5360",
+      "5345",
+      "5325"
+    ],
+    "value": 523000,
+    "postedDate": "2026-04-15",
+    "responseDate": "2026-05-17",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0103",
+    "solicitationNumber": "70RSAT-25-R-8544",
+    "title": "Miscellaneous Power Transmission Equipment — Repair and Overhaul",
+    "description": "The Government intends to award a sole-source contract for miscellaneous power transmission equipment to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "3040"
+    ],
+    "value": 116000,
+    "postedDate": "2026-04-04",
+    "responseDate": "2026-05-10",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Robins AFB, GA"
+  },
+  {
+    "id": "C0245",
+    "solicitationNumber": "FA8601-24-R-2551",
+    "title": "Procurement of Wire, Nonelectrical",
+    "description": "Brand-name-or-equal procurement for wire, nonelectrical used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "9505",
+      "9520"
+    ],
+    "value": 5000,
+    "postedDate": "2026-03-24",
+    "responseDate": "2026-04-26",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0244",
+    "solicitationNumber": "SPE1C1-26-R-6089",
+    "title": "Procurement of Wire, Nonelectrical",
+    "description": "Firm-fixed-price IDIQ for wire, nonelectrical. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "DLA Troop Support",
+    "fscCodes": [
+      "9505"
+    ],
+    "value": 9500,
+    "postedDate": "2026-03-30",
+    "responseDate": "2026-05-04",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Corpus Christi, TX"
+  },
+  {
+    "id": "C0052",
+    "solicitationNumber": "36C24E-26-R-0981",
+    "title": "Supply of Aircraft Hydraulic, Vacuum, And De-Icing System Components for Naval Operations",
+    "description": "This solicitation seeks qualified vendors to supply aircraft hydraulic, vacuum, and de-icing system components meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "Department of Veterans Affairs",
+    "fscCodes": [
+      "1650",
+      "1660",
+      "1670"
+    ],
+    "value": 681000,
+    "postedDate": "2026-04-18",
+    "responseDate": "2026-06-01",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0128",
+    "solicitationNumber": "80JSC0-24-R-4177",
+    "title": "Fiber Rope, Cordage, And Twine — Depot-Level Maintenance",
+    "description": "The Government intends to award a sole-source contract for fiber rope, cordage, and twine to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "4020",
+      "4030"
+    ],
+    "value": 87000,
+    "postedDate": "2026-04-06",
+    "responseDate": "2026-04-28",
+    "setAside": "Women-Owned Small Business",
+    "location": "Crane, IN"
+  },
+  {
+    "id": "C0130",
+    "solicitationNumber": "47QSMD-24-R-4561",
+    "title": "Fiber Rope, Cordage, And Twine — Forecasted Demand FY26",
+    "description": "Firm-fixed-price IDIQ for fiber rope, cordage, and twine. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "4020"
+    ],
+    "value": 28000,
+    "postedDate": "2026-03-24",
+    "responseDate": "2026-06-17",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Crane, IN"
+  },
+  {
+    "id": "C0116",
+    "solicitationNumber": "70RSAT-26-R-9279",
+    "title": "Supply of Mining, Rock Drilling, Earth Boring, And Related Equipment for Naval Operations",
+    "description": "This solicitation seeks qualified vendors to supply mining, rock drilling, earth boring, and related equipment meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "3820",
+      "3895"
+    ],
+    "value": 105000,
+    "postedDate": "2026-04-05",
+    "responseDate": "2026-06-13",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Aberdeen Proving Ground, MD"
+  },
+  {
+    "id": "C0145",
+    "solicitationNumber": "FA8601-24-R-4051",
+    "title": "Supply of Valves, Powered for Naval Operations",
+    "description": "Commercial-item acquisition under FAR Part 12 for valves, powered. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "4810",
+      "4820"
+    ],
+    "value": 4248500,
+    "postedDate": "2026-04-05",
+    "responseDate": "2026-06-05",
+    "setAside": "Full and Open Competition",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0183",
+    "solicitationNumber": "N00383-26-R-9708",
+    "title": "Capacitors — Spare Parts",
+    "description": "This solicitation seeks qualified vendors to supply capacitors meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Navy — NAVSUP",
+    "fscCodes": [
+      "5910",
+      "5955",
+      "5961"
+    ],
+    "value": 1659000,
+    "postedDate": "2026-03-25",
+    "responseDate": "2026-05-29",
+    "setAside": "Small Business Set-Aside",
+    "location": "Tobyhanna, PA"
+  },
+  {
+    "id": "C0042",
+    "solicitationNumber": "80JSC0-25-R-8972",
+    "title": "Aircraft Propellers And Components — Forecasted Demand FY26",
+    "description": "Brand-name-or-equal procurement for aircraft propellers and components used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "1610"
+    ],
+    "value": 472000,
+    "postedDate": "2026-03-26",
+    "responseDate": "2026-06-04",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Tinker AFB, OK"
+  },
+  {
+    "id": "C0250",
+    "solicitationNumber": "36C24E-24-R-9301",
+    "title": "Procurement of Wire, Nonelectrical, Nonferrous Base Metal",
+    "description": "The Government intends to award a sole-source contract for wire, nonelectrical, nonferrous base metal to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "Department of Veterans Affairs",
+    "fscCodes": [
+      "9525",
+      "9515",
+      "9540"
+    ],
+    "value": 36500,
+    "postedDate": "2026-04-04",
+    "responseDate": "2026-06-07",
+    "setAside": "Women-Owned Small Business",
+    "location": "Redstone Arsenal, AL"
+  },
+  {
+    "id": "C0144",
+    "solicitationNumber": "N00019-24-R-0004",
+    "title": "Valves, Powered — Repair and Overhaul",
+    "description": "This solicitation seeks qualified vendors to supply valves, powered meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "4810",
+      "4820"
+    ],
+    "value": 16000,
+    "postedDate": "2026-04-02",
+    "responseDate": "2026-05-08",
+    "setAside": "Full and Open Competition",
+    "location": "Albany, GA"
+  },
+  {
+    "id": "C0048",
+    "solicitationNumber": "M67004-24-R-7010",
+    "title": "Aircraft Wheel And Brake Systems — Replacement Program",
+    "description": "Firm-fixed-price IDIQ for aircraft wheel and brake systems. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "1630",
+      "1610"
+    ],
+    "value": 235000,
+    "postedDate": "2026-04-09",
+    "responseDate": "2026-04-26",
+    "setAside": "Small Business Set-Aside",
+    "location": "Red River Army Depot, TX"
+  },
+  {
+    "id": "C0014",
+    "solicitationNumber": "N00019-26-R-5742",
+    "title": "Ammunition, 75MM Through 125MM — Forecasted Demand FY26",
+    "description": "The Government intends to award a sole-source contract for ammunition, 75mm through 125mm to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "1315",
+      "1305"
+    ],
+    "value": 96000,
+    "postedDate": "2026-04-13",
+    "responseDate": "2026-05-11",
+    "setAside": "Women-Owned Small Business",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0027",
+    "solicitationNumber": "80JSC0-25-R-0287",
+    "title": "Aircraft, Fixed Wing — Replacement Program",
+    "description": "The NASA — Johnson Space Center requires a reliable source for aircraft, fixed wing. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "1510",
+      "1560",
+      "1550"
+    ],
+    "value": 22000,
+    "postedDate": "2026-04-03",
+    "responseDate": "2026-07-03",
+    "setAside": "Women-Owned Small Business",
+    "location": "Corpus Christi, TX"
+  },
+  {
+    "id": "C0232",
+    "solicitationNumber": "80JSC0-25-R-1451",
+    "title": "Chemicals — Repair and Overhaul",
+    "description": "Brand-name-or-equal procurement for chemicals used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "6810"
+    ],
+    "value": 52500,
+    "postedDate": "2026-03-26",
+    "responseDate": "2026-06-14",
+    "setAside": "8(a) Competitive",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0094",
+    "solicitationNumber": "N00019-25-R-4181",
+    "title": "Diesel Engines And Components — Forecasted Demand FY26",
+    "description": "Firm-fixed-price IDIQ for diesel engines and components. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "2815",
+      "2840",
+      "2835"
+    ],
+    "value": 4450500,
+    "postedDate": "2026-04-19",
+    "responseDate": "2026-04-26",
+    "setAside": "Women-Owned Small Business",
+    "location": "Wright-Patterson AFB, OH"
+  },
+  {
+    "id": "C0082",
+    "solicitationNumber": "SPE4A5-25-R-8421",
+    "title": "Vehicular Cab, Body, And Frame Structural Components — Replacement Program",
+    "description": "This solicitation seeks qualified vendors to supply vehicular cab, body, and frame structural components meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "2510"
+    ],
+    "value": 43500,
+    "postedDate": "2026-04-06",
+    "responseDate": "2026-06-21",
+    "setAside": "Small Business Set-Aside",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0154",
+    "solicitationNumber": "80JSC0-24-R-3518",
+    "title": "Screws for Fleet Sustainment",
+    "description": "The Government intends to award a sole-source contract for screws to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "5305",
+      "5330",
+      "5350"
+    ],
+    "value": 1800000,
+    "postedDate": "2026-04-20",
+    "responseDate": "2026-06-12",
+    "setAside": "Full and Open Competition",
+    "location": "Tobyhanna, PA"
+  },
+  {
+    "id": "C0100",
+    "solicitationNumber": "80JSC0-26-R-5864",
+    "title": "Torque Converters And Speed Changers — Repair and Overhaul",
+    "description": "This solicitation seeks qualified vendors to supply torque converters and speed changers meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "3010",
+      "3040",
+      "3030"
+    ],
+    "value": 445000,
+    "postedDate": "2026-03-22",
+    "responseDate": "2026-06-19",
+    "setAside": "Sole Source",
+    "location": "Albany, GA"
+  },
+  {
+    "id": "C0111",
+    "solicitationNumber": "SPE7LX-25-R-9334",
+    "title": "Bending And Forming Machines — Repair and Overhaul",
+    "description": "Firm-fixed-price IDIQ for bending and forming machines. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "3441"
+    ],
+    "value": 21500,
+    "postedDate": "2026-03-28",
+    "responseDate": "2026-06-14",
+    "setAside": "Women-Owned Small Business",
+    "location": "Corpus Christi, TX"
+  },
+  {
+    "id": "C0110",
+    "solicitationNumber": "80JSC0-24-R-6431",
+    "title": "Bending And Forming Machines — Repair and Overhaul",
+    "description": "Firm-fixed-price IDIQ for bending and forming machines. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "3441",
+      "3446"
+    ],
+    "value": 15000,
+    "postedDate": "2026-04-13",
+    "responseDate": "2026-06-07",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Norfolk, VA"
+  },
+  {
+    "id": "C0206",
+    "solicitationNumber": "SPE7LX-26-R-9055",
+    "title": "Generators And Generator Sets, Electrical — Spare Parts",
+    "description": "Commercial-item acquisition under FAR Part 12 for generators and generator sets, electrical. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "6115",
+      "6120",
+      "6110"
+    ],
+    "value": 101000,
+    "postedDate": "2026-04-14",
+    "responseDate": "2026-05-20",
+    "setAside": "Small Business Set-Aside",
+    "location": "Robins AFB, GA"
+  },
+  {
+    "id": "C0125",
+    "solicitationNumber": "70RSAT-25-R-6263",
+    "title": "Procurement of Chain And Wire Rope",
+    "description": "Commercial-item acquisition under FAR Part 12 for chain and wire rope. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "4010",
+      "4030"
+    ],
+    "value": 8000,
+    "postedDate": "2026-04-06",
+    "responseDate": "2026-05-03",
+    "setAside": "8(a) Competitive",
+    "location": "Wright-Patterson AFB, OH"
+  },
+  {
+    "id": "C0150",
+    "solicitationNumber": "W91CRB-26-R-1531",
+    "title": "Requirements Contract for Valves, Nonpowered",
+    "description": "The U.S. Army — ACC-APG requires a reliable source for valves, nonpowered. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Army — ACC-APG",
+    "fscCodes": [
+      "4820",
+      "4810"
+    ],
+    "value": 245500,
+    "postedDate": "2026-04-15",
+    "responseDate": "2026-05-21",
+    "setAside": "Small Business Set-Aside",
+    "location": "Corpus Christi, TX"
+  },
+  {
+    "id": "C0102",
+    "solicitationNumber": "SPE7LX-26-R-6264",
+    "title": "Miscellaneous Power Transmission Equipment — IDIQ",
+    "description": "Brand-name-or-equal procurement for miscellaneous power transmission equipment used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "3040",
+      "3020",
+      "3030"
+    ],
+    "value": 4596000,
+    "postedDate": "2026-03-28",
+    "responseDate": "2026-06-24",
+    "setAside": "8(a) Competitive",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0248",
+    "solicitationNumber": "M67004-26-R-5038",
+    "title": "Wire, Nonelectrical, Nonferrous Base Metal — Replacement Program",
+    "description": "The USMC — MCLB Albany requires a reliable source for wire, nonelectrical, nonferrous base metal. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "9525",
+      "9530",
+      "9540"
+    ],
+    "value": 169000,
+    "postedDate": "2026-04-01",
+    "responseDate": "2026-04-26",
+    "setAside": "Sole Source",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0066",
+    "solicitationNumber": "70RSAT-26-R-8936",
+    "title": "Combat Ships And Landing Vessels — Repair and Overhaul",
+    "description": "The Government intends to award a sole-source contract for combat ships and landing vessels to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "1905"
+    ],
+    "value": 1053500,
+    "postedDate": "2026-03-22",
+    "responseDate": "2026-07-03",
+    "setAside": "Small Business Set-Aside",
+    "location": "Tobyhanna, PA"
+  },
+  {
+    "id": "C0241",
+    "solicitationNumber": "80JSC0-26-R-2984",
+    "title": "Supply of Rubber Fabricated Materials for Naval Operations",
+    "description": "Brand-name-or-equal procurement for rubber fabricated materials used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "9320",
+      "9330"
+    ],
+    "value": 24000,
+    "postedDate": "2026-04-06",
+    "responseDate": "2026-07-04",
+    "setAside": "Women-Owned Small Business",
+    "location": "Wright-Patterson AFB, OH"
+  },
+  {
+    "id": "C0146",
+    "solicitationNumber": "W91CRB-26-R-5736",
+    "title": "Valves, Powered for Fleet Sustainment",
+    "description": "The Government intends to award a sole-source contract for valves, powered to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "U.S. Army — ACC-APG",
+    "fscCodes": [
+      "4810",
+      "4820"
+    ],
+    "value": 327500,
+    "postedDate": "2026-04-18",
+    "responseDate": "2026-06-07",
+    "setAside": "Full and Open Competition",
+    "location": "Crane, IN"
+  },
+  {
+    "id": "C0193",
+    "solicitationNumber": "36C24E-26-R-5152",
+    "title": "Supply of Relays And Solenoids for Naval Operations",
+    "description": "Firm-fixed-price IDIQ for relays and solenoids. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "Department of Veterans Affairs",
+    "fscCodes": [
+      "5945",
+      "5961"
+    ],
+    "value": 1637500,
+    "postedDate": "2026-04-15",
+    "responseDate": "2026-05-17",
+    "setAside": "Full and Open Competition",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0001",
+    "solicitationNumber": "FA8601-26-R-6262",
+    "title": "Guns, Through 30MM — IDIQ",
+    "description": "This solicitation seeks qualified vendors to supply guns, through 30mm meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "1005",
+      "1070",
+      "1035"
+    ],
+    "value": 70000,
+    "postedDate": "2026-03-30",
+    "responseDate": "2026-06-14",
+    "setAside": "Women-Owned Small Business",
+    "location": "Red River Army Depot, TX"
+  },
+  {
+    "id": "C0215",
+    "solicitationNumber": "M67004-24-R-3539",
+    "title": "Supply of Miscellaneous Electric Power And Distribution Equipment for Naval Operations",
+    "description": "This solicitation seeks qualified vendors to supply miscellaneous electric power and distribution equipment meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "6150",
+      "6110"
+    ],
+    "value": 425000,
+    "postedDate": "2026-04-12",
+    "responseDate": "2026-05-07",
+    "setAside": "Full and Open Competition",
+    "location": "Tobyhanna, PA"
+  },
+  {
+    "id": "C0189",
+    "solicitationNumber": "N00019-24-R-8141",
+    "title": "Supply of Switches for Naval Operations",
+    "description": "The U.S. Navy — NAVAIR requires a reliable source for switches. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "5930",
+      "5995"
+    ],
+    "value": 1280500,
+    "postedDate": "2026-04-09",
+    "responseDate": "2026-05-16",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Philadelphia, PA"
+  },
+  {
+    "id": "C0098",
+    "solicitationNumber": "M67004-26-R-7899",
+    "title": "Gas Turbines And Jet Engines, Aircraft, Prime Moving; And Components — IDIQ",
+    "description": "Firm-fixed-price IDIQ for gas turbines and jet engines, aircraft, prime moving; and components. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "2840",
+      "2835"
+    ],
+    "value": 1111500,
+    "postedDate": "2026-04-20",
+    "responseDate": "2026-06-22",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Tinker AFB, OK"
+  },
+  {
+    "id": "C0160",
+    "solicitationNumber": "N00383-26-R-1131",
+    "title": "Procurement of Studs",
+    "description": "This solicitation seeks qualified vendors to supply studs meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "U.S. Navy — NAVSUP",
+    "fscCodes": [
+      "5307",
+      "5360"
+    ],
+    "value": 30500,
+    "postedDate": "2026-04-15",
+    "responseDate": "2026-05-02",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Port Hueneme, CA"
+  },
+  {
+    "id": "C0121",
+    "solicitationNumber": "80JSC0-24-R-0818",
+    "title": "Requirements Contract for Blocks, Tackle, Rigging, And Slings",
+    "description": "The Government intends to award a sole-source contract for blocks, tackle, rigging, and slings to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "NASA — Johnson Space Center",
+    "fscCodes": [
+      "3940"
+    ],
+    "value": 51000,
+    "postedDate": "2026-04-12",
+    "responseDate": "2026-05-06",
+    "setAside": "Small Business Set-Aside",
+    "location": "Hill AFB, UT"
+  },
+  {
+    "id": "C0106",
+    "solicitationNumber": "M67004-25-R-8245",
+    "title": "Miscellaneous Power Transmission Equipment — Depot-Level Maintenance",
+    "description": "Brand-name-or-equal procurement for miscellaneous power transmission equipment used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "3040",
+      "3010",
+      "3020"
+    ],
+    "value": 731000,
+    "postedDate": "2026-04-12",
+    "responseDate": "2026-06-14",
+    "setAside": "Sole Source",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0019",
+    "solicitationNumber": "FA8601-25-R-3942",
+    "title": "Supply of Bombs for Naval Operations",
+    "description": "The U.S. Air Force requires a reliable source for bombs. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "1325",
+      "1365"
+    ],
+    "value": 2758500,
+    "postedDate": "2026-04-13",
+    "responseDate": "2026-04-27",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0141",
+    "solicitationNumber": "70Z03-25-R-6433",
+    "title": "Hose And Flexible Tubing for Fleet Sustainment",
+    "description": "The Government intends to award a sole-source contract for hose and flexible tubing to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "U.S. Coast Guard",
+    "fscCodes": [
+      "4720",
+      "4730"
+    ],
+    "value": 1673500,
+    "postedDate": "2026-04-08",
+    "responseDate": "2026-05-21",
+    "setAside": "Women-Owned Small Business",
+    "location": "Hill AFB, UT"
+  },
+  {
+    "id": "C0168",
+    "solicitationNumber": "70RSAT-25-R-1067",
+    "title": "Rivets — Repair and Overhaul",
+    "description": "Commercial-item acquisition under FAR Part 12 for rivets. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "5320",
+      "5355"
+    ],
+    "value": 6500,
+    "postedDate": "2026-04-02",
+    "responseDate": "2026-06-18",
+    "setAside": "8(a) Competitive",
+    "location": "Mechanicsburg, PA"
+  },
+  {
+    "id": "C0093",
+    "solicitationNumber": "SPE4A5-26-R-6727",
+    "title": "Diesel Engines And Components — Forecasted Demand FY26",
+    "description": "Brand-name-or-equal procurement for diesel engines and components used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "2815",
+      "2830",
+      "2835"
+    ],
+    "value": 68500,
+    "postedDate": "2026-04-12",
+    "responseDate": "2026-06-18",
+    "setAside": "8(a) Competitive",
+    "location": "Tobyhanna, PA"
+  },
+  {
+    "id": "C0040",
+    "solicitationNumber": "W56HZV-25-R-7623",
+    "title": "Aircraft Propellers And Components — Depot-Level Maintenance",
+    "description": "The Government intends to award a sole-source contract for aircraft propellers and components to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "1610",
+      "1677",
+      "1660"
+    ],
+    "value": 905500,
+    "postedDate": "2026-04-11",
+    "responseDate": "2026-05-31",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Aberdeen Proving Ground, MD"
+  },
+  {
+    "id": "C0143",
+    "solicitationNumber": "N00383-25-R-0186",
+    "title": "Hose, Pipe, Tube, Lubrication, And Railing Fittings — Replacement Program",
+    "description": "The Government intends to award a sole-source contract for hose, pipe, tube, lubrication, and railing fittings to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "U.S. Navy — NAVSUP",
+    "fscCodes": [
+      "4730",
+      "4720"
+    ],
+    "value": 97500,
+    "postedDate": "2026-03-24",
+    "responseDate": "2026-06-11",
+    "setAside": "8(a) Competitive",
+    "location": "Rock Island, IL"
+  },
+  {
+    "id": "C0124",
+    "solicitationNumber": "W91CRB-25-R-1413",
+    "title": "Supply of Chain And Wire Rope for Naval Operations",
+    "description": "Firm-fixed-price IDIQ for chain and wire rope. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "U.S. Army — ACC-APG",
+    "fscCodes": [
+      "4010",
+      "4030"
+    ],
+    "value": 825500,
+    "postedDate": "2026-04-19",
+    "responseDate": "2026-06-12",
+    "setAside": "Sole Source",
+    "location": "Wright-Patterson AFB, OH"
+  },
+  {
+    "id": "C0157",
+    "solicitationNumber": "70RSAT-24-R-1004",
+    "title": "Bolts — Replacement Program",
+    "description": "The Department of Homeland Security requires a reliable source for bolts. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "5306",
+      "5335"
+    ],
+    "value": 112000,
+    "postedDate": "2026-04-04",
+    "responseDate": "2026-06-17",
+    "setAside": "Full and Open Competition",
+    "location": "Jacksonville, FL"
+  },
+  {
+    "id": "C0229",
+    "solicitationNumber": "SPE7LX-25-R-6609",
+    "title": "Requirements Contract for Chemicals",
+    "description": "The Government intends to award a sole-source contract for chemicals to the approved source identified in the diminishing-manufacturing-sources package, pending market research.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "6810",
+      "6835"
+    ],
+    "value": 7000,
+    "postedDate": "2026-04-02",
+    "responseDate": "2026-05-28",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Philadelphia, PA"
+  },
+  {
+    "id": "C0007",
+    "solicitationNumber": "FA8601-24-R-6410",
+    "title": "Supply of Guns, Over 30MM Up To 75MM for Naval Operations",
+    "description": "Firm-fixed-price IDIQ for guns, over 30mm up to 75mm. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "1010",
+      "1070"
+    ],
+    "value": 22500,
+    "postedDate": "2026-03-24",
+    "responseDate": "2026-05-14",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Tinker AFB, OK"
+  },
+  {
+    "id": "C0135",
+    "solicitationNumber": "47QSMD-25-R-8339",
+    "title": "Fittings For Rope, Cable, And Chain for Fleet Sustainment",
+    "description": "Commercial-item acquisition under FAR Part 12 for fittings for rope, cable, and chain. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "GSA — Federal Acquisition Service",
+    "fscCodes": [
+      "4030",
+      "4010"
+    ],
+    "value": 20500,
+    "postedDate": "2026-03-30",
+    "responseDate": "2026-05-16",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Robins AFB, GA"
+  },
+  {
+    "id": "C0050",
+    "solicitationNumber": "FA8601-25-R-7533",
+    "title": "Requirements Contract for Aircraft Control Cable Products",
+    "description": "The U.S. Air Force requires a reliable source for aircraft control cable products. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "1640"
+    ],
+    "value": 26000,
+    "postedDate": "2026-04-04",
+    "responseDate": "2026-06-14",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Tobyhanna, PA"
+  },
+  {
+    "id": "C0049",
+    "solicitationNumber": "SPE4A5-25-R-1353",
+    "title": "Aircraft Wheel And Brake Systems — Forecasted Demand FY26",
+    "description": "The DLA Aviation requires a reliable source for aircraft wheel and brake systems. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "DLA Aviation",
+    "fscCodes": [
+      "1630",
+      "1610",
+      "1620"
+    ],
+    "value": 673500,
+    "postedDate": "2026-04-11",
+    "responseDate": "2026-05-19",
+    "setAside": "Women-Owned Small Business",
+    "location": "Albany, GA"
+  },
+  {
+    "id": "C0016",
+    "solicitationNumber": "FA8601-24-R-6095",
+    "title": "Ammunition, 75MM Through 125MM — Replacement Program",
+    "description": "Brand-name-or-equal procurement for ammunition, 75mm through 125mm used in field maintenance applications. Offerors proposing equal products must provide technical data packages.",
+    "agency": "U.S. Air Force",
+    "fscCodes": [
+      "1315",
+      "1367",
+      "1338"
+    ],
+    "value": 649000,
+    "postedDate": "2026-04-15",
+    "responseDate": "2026-04-29",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Philadelphia, PA"
+  },
+  {
+    "id": "C0038",
+    "solicitationNumber": "W56HZV-24-R-3204",
+    "title": "Airframe Structural Components — Depot-Level Maintenance",
+    "description": "Firm-fixed-price IDIQ for airframe structural components. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "U.S. Army — TACOM",
+    "fscCodes": [
+      "1560"
+    ],
+    "value": 42000,
+    "postedDate": "2026-04-01",
+    "responseDate": "2026-05-08",
+    "setAside": "HUBZone Set-Aside",
+    "location": "Redstone Arsenal, AL"
+  },
+  {
+    "id": "C0053",
+    "solicitationNumber": "70RSAT-25-R-3908",
+    "title": "Procurement of Aircraft Hydraulic, Vacuum, And De-Icing System Components",
+    "description": "The Department of Homeland Security requires a reliable source for aircraft hydraulic, vacuum, and de-icing system components. Offerors must demonstrate past performance on similar contracts and the ability to meet quality and on-time delivery standards.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "1650",
+      "1670"
+    ],
+    "value": 8500,
+    "postedDate": "2026-04-20",
+    "responseDate": "2026-04-30",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "China Lake, CA"
+  },
+  {
+    "id": "C0108",
+    "solicitationNumber": "70RSAT-25-R-2645",
+    "title": "Lathes — Forecasted Demand FY26",
+    "description": "Commercial-item acquisition under FAR Part 12 for lathes. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "Department of Homeland Security",
+    "fscCodes": [
+      "3416",
+      "3441"
+    ],
+    "value": 31000,
+    "postedDate": "2026-03-31",
+    "responseDate": "2026-05-17",
+    "setAside": "Sole Source",
+    "location": "Crane, IN"
+  },
+  {
+    "id": "C0201",
+    "solicitationNumber": "M67004-24-R-4309",
+    "title": "Supply of Electrical Control Equipment for Naval Operations",
+    "description": "Firm-fixed-price IDIQ for electrical control equipment. Minimum guarantee applies; maximum ceiling as specified in Section B. Delivery to CONUS locations per task order.",
+    "agency": "USMC — MCLB Albany",
+    "fscCodes": [
+      "6110"
+    ],
+    "value": 23500,
+    "postedDate": "2026-04-09",
+    "responseDate": "2026-05-23",
+    "setAside": "8(a) Competitive",
+    "location": "Red River Army Depot, TX"
+  },
+  {
+    "id": "C0254",
+    "solicitationNumber": "SPE7LX-24-R-0138",
+    "title": "Supply of Structural Shapes, Nonferrous Base Metal for Naval Operations",
+    "description": "This solicitation seeks qualified vendors to supply structural shapes, nonferrous base metal meeting the applicable specifications and performance requirements. Deliveries will be scheduled over a 12-month ordering period with options to extend.",
+    "agency": "DLA Land and Maritime",
+    "fscCodes": [
+      "9540"
+    ],
+    "value": 82000,
+    "postedDate": "2026-03-24",
+    "responseDate": "2026-05-11",
+    "setAside": "Service-Disabled Veteran-Owned Small Business",
+    "location": "Yorktown, VA"
+  },
+  {
+    "id": "C0161",
+    "solicitationNumber": "N00019-25-R-0864",
+    "title": "Requirements Contract for Studs",
+    "description": "Commercial-item acquisition under FAR Part 12 for studs. Evaluation will be based on best value with technical capability, past performance, and price.",
+    "agency": "U.S. Navy — NAVAIR",
+    "fscCodes": [
+      "5307",
+      "5320"
+    ],
+    "value": 208500,
+    "postedDate": "2026-04-10",
+    "responseDate": "2026-06-28",
+    "setAside": "Sole Source",
+    "location": "China Lake, CA"
+  }
+]

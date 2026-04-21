@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "build-fsc": "node scripts/build-fsc-data.mjs"
+    "build-fsc": "node scripts/build-fsc-data.mjs",
+    "build-contracts": "node scripts/build-dummy-contracts.mjs"
   },
   "dependencies": {
     "next": "16.2.4",
