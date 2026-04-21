@@ -29,9 +29,9 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body>
+      <body className="flex min-h-full flex-col bg-[#f6f6f6]">
         <MyCodesProvider>
-          {children}
+          <div className="flex-1">{children}</div>
           <Footer />
         </MyCodesProvider>
       </body>

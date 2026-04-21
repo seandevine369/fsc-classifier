@@ -53,7 +53,11 @@ const FIELD_WEIGHT = {
   groupTitle: 0.5,
 };
 
-export function shortlist(profile: Profile, topN = 50): ShortlistHit[] {
+export function shortlist(
+  profile: Profile,
+  topN = 50,
+  groupCodes?: string[],
+): ShortlistHit[] {
   // Source-side weights — what the profile is telling us. Industries are the
   // strongest group-level cue; products are the strongest code-level cue.
   const weighted: Array<[string, number]> = [];
@@ -73,8 +77,11 @@ export function shortlist(profile: Profile, topN = 50): ShortlistHit[] {
   }
   if (termWeights.size === 0) return [];
 
+  const groupFilter = groupCodes && groupCodes.length > 0 ? new Set(groupCodes) : null;
+
   const hits: ShortlistHit[] = [];
   for (const h of HAYSTACKS) {
+    if (groupFilter && h.code.groupCode && !groupFilter.has(h.code.groupCode)) continue;
     let score = 0;
     for (const [term, weight] of termWeights) {
       // Take the STRONGEST field match for this term (not sum across fields):
